@@ -44,6 +44,6 @@
  const style=document.createElement("style");style.textContent=Object.entries(columnIndex).map(([key,n])=>'body.visitor-hide-'+key+' #visitorTable th:nth-child('+n+'),body.visitor-hide-'+key+' #visitorTable td:nth-child('+n+'){display:none}').join("");document.head.appendChild(style);
  document.querySelectorAll("[data-vcol]").forEach(box=>box.addEventListener("change",()=>{document.body.classList.toggle("visitor-hide-"+box.dataset.vcol,!box.checked);}));
  $("visitorTrust").addEventListener("change",load);
- $("visitorClear").addEventListener("click",()=>{$("visitorQuery").value="";$("visitorCountry").value="";$("visitorDevice").value="";$("visitorStatus").value="";load();});
+ $("visitorClear").addEventListener("click",()=>{$("visitorQuery").value="";$("visitorCountry").value="";$("visitorDevice").value="";$("visitorStatus").value="";$("visitorTrust").value="";load();});
  load();
 })();
