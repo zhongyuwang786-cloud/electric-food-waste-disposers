@@ -6,7 +6,7 @@
  function notice(msg,error=false){$("visitorNotice").textContent=msg;$("visitorNotice").className=error?"error":"muted";}
  async function load(){
   notice("正在查询访客记录…");$("visitorRefresh").disabled=true;
-  const p=new URLSearchParams();if($("visitorQuery").value.trim())p.set("q",$("visitorQuery").value.trim());if($("visitorCountry").value)p.set("country",$("visitorCountry").value);if($("visitorDevice").value)p.set("device",$("visitorDevice").value);if($("visitorStatus").value)p.set("status",$("visitorStatus").value);
+  const p=new URLSearchParams();if($("visitorQuery").value.trim())p.set("q",$("visitorQuery").value.trim());if($("visitorCountry").value)p.set("country",$("visitorCountry").value);if($("visitorDevice").value)p.set("device",$("visitorDevice").value);if($("visitorStatus").value)p.set("status",$("visitorStatus").value);if($("visitorTrust").value)p.set("trust",$("visitorTrust").value);
   try{
    const d=await request("/api/admin/visitors?"+p);
    const country=$("visitorCountry"),selected=country.value;
@@ -39,6 +39,11 @@
   catch(e){box.textContent=e.message;}
  }
  $("visitorRefresh").addEventListener("click",load);$("visitorSearch").addEventListener("click",load);$("visitorQuery").addEventListener("keydown",e=>{if(e.key==="Enter")load();});$("visitorCountry").addEventListener("change",load);$("visitorDevice").addEventListener("change",load);$("visitorStatus").addEventListener("change",load);
+ $("visitorColumnsToggle").addEventListener("click",()=>{$("visitorColumnPanel").hidden=!$("visitorColumnPanel").hidden;});
+ const columnIndex={ip:2,place:3,device:4,trust:5,sessions:6,pages:7,active:8,first:9,last:10,status:11,actions:12};
+ const style=document.createElement("style");style.textContent=Object.entries(columnIndex).map(([key,n])=>'body.visitor-hide-'+key+' #visitorTable th:nth-child('+n+'),body.visitor-hide-'+key+' #visitorTable td:nth-child('+n+'){display:none}').join("");document.head.appendChild(style);
+ document.querySelectorAll("[data-vcol]").forEach(box=>box.addEventListener("change",()=>{document.body.classList.toggle("visitor-hide-"+box.dataset.vcol,!box.checked);}));
+ $("visitorTrust").addEventListener("change",load);
  $("visitorClear").addEventListener("click",()=>{$("visitorQuery").value="";$("visitorCountry").value="";$("visitorDevice").value="";$("visitorStatus").value="";load();});
  load();
 })();
