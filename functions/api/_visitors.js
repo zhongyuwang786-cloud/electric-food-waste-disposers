@@ -35,7 +35,7 @@ export async function recordVisitor(request,env){
 }
 export async function visitorBlockResponse(request,env){
  const path=new URL(request.url).pathname,ip=request.headers.get("CF-Connecting-IP");
- if(!ip||path==="/admin"||path.startsWith("/admin/")||path.startsWith("/api/admin/"))return null;
+ if(!ip||path==="/admin"||path.startsWith("/admin/")||path.startsWith("/api/admin/")||!(request.headers.get("Accept")||"").includes("text/html"))return null;
  try{
   await ensureVisitorSchema(env);
   const control=await env.DB.prepare("SELECT status FROM site_visitor_controls WHERE ip=?").bind(ip).first();
