@@ -1,0 +1,358 @@
+{
+  "date": "2026-12-04",
+  "purpose": "Pre-change backup for removing an outdated alternateName from public Organization JSON-LD.",
+  "excludedLocale": "zh-tw (not inspected or modified, per user preference)",
+  "files": [
+    {
+      "path": "public/en/index.html",
+      "blobSha": "f96313078b3d06ff6c20f9ccc2e00a005d1dea27",
+      "organizationSchema": {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://electricfoodwaste.com/#organization",
+        "name": "Electric Food Waste Disposers",
+        "alternateName": "义乌市飞浦星日用品有限公司",
+        "url": "https://electricfoodwaste.com/",
+        "description": "Manufacturer of electric kitchen food waste dryers using heating and drying technology for volume and weight reduction, with B2B OEM and ODM cooperation.",
+        "knowsAbout": [
+          "Electric food waste dryers",
+          "Kitchen food waste drying",
+          "Food waste volume reduction",
+          "OEM manufacturing",
+          "ODM customization"
+        ],
+        "areaServed": "Worldwide",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "Sales inquiries",
+          "email": "zhongyuwang786@gmail.com",
+          "telephone": "+86 15820479535",
+          "availableLanguage": [
+            "English",
+            "Japanese",
+            "Korean",
+            "Spanish",
+            "Portuguese",
+            "German",
+            "Russian",
+            "Arabic",
+            "Simplified Chinese",
+            "Traditional Chinese"
+          ]
+        }
+      }
+    },
+    {
+      "path": "public/ja/index.html",
+      "blobSha": "1e8c3ea09bae0b11c392c0a42d734d6aaba417ea",
+      "organizationSchema": {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://electricfoodwaste.com/#organization",
+        "name": "Electric Food Waste Disposers",
+        "alternateName": "义乌市飞浦星日用品有限公司",
+        "url": "https://electricfoodwaste.com/",
+        "description": "Manufacturer of electric kitchen food waste dryers using heating and drying technology for volume and weight reduction, with B2B OEM and ODM cooperation.",
+        "knowsAbout": [
+          "Electric food waste dryers",
+          "Kitchen food waste drying",
+          "Food waste volume reduction",
+          "OEM manufacturing",
+          "ODM customization"
+        ],
+        "areaServed": "Worldwide",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "Sales inquiries",
+          "email": "zhongyuwang786@gmail.com",
+          "telephone": "+86 15820479535",
+          "availableLanguage": [
+            "English",
+            "Japanese",
+            "Korean",
+            "Spanish",
+            "Portuguese",
+            "German",
+            "Russian",
+            "Arabic",
+            "Simplified Chinese",
+            "Traditional Chinese"
+          ]
+        }
+      }
+    },
+    {
+      "path": "public/ko/index.html",
+      "blobSha": "9fafce37f7cd5f6164a4dabc744295a2f94790e2",
+      "organizationSchema": {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://electricfoodwaste.com/#organization",
+        "name": "Electric Food Waste Disposers",
+        "alternateName": "义乌市飞浦星日用品有限公司",
+        "url": "https://electricfoodwaste.com/",
+        "description": "Manufacturer of electric kitchen food waste dryers using heating and drying technology for volume and weight reduction, with B2B OEM and ODM cooperation.",
+        "knowsAbout": [
+          "Electric food waste dryers",
+          "Kitchen food waste drying",
+          "Food waste volume reduction",
+          "OEM manufacturing",
+          "ODM customization"
+        ],
+        "areaServed": "Worldwide",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "Sales inquiries",
+          "email": "zhongyuwang786@gmail.com",
+          "telephone": "+86 15820479535",
+          "availableLanguage": [
+            "English",
+            "Japanese",
+            "Korean",
+            "Spanish",
+            "Portuguese",
+            "German",
+            "Russian",
+            "Arabic",
+            "Simplified Chinese",
+            "Traditional Chinese"
+          ]
+        }
+      }
+    },
+    {
+      "path": "public/es/index.html",
+      "blobSha": "028b7127cb4aace765dadae5e0442702cea85b97",
+      "organizationSchema": {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://electricfoodwaste.com/#organization",
+        "name": "Electric Food Waste Disposers",
+        "alternateName": "义乌市飞浦星日用品有限公司",
+        "url": "https://electricfoodwaste.com/",
+        "description": "Manufacturer of electric kitchen food waste dryers using heating and drying technology for volume and weight reduction, with B2B OEM and ODM cooperation.",
+        "knowsAbout": [
+          "Electric food waste dryers",
+          "Kitchen food waste drying",
+          "Food waste volume reduction",
+          "OEM manufacturing",
+          "ODM customization"
+        ],
+        "areaServed": "Worldwide",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "Sales inquiries",
+          "email": "zhongyuwang786@gmail.com",
+          "telephone": "+86 15820479535",
+          "availableLanguage": [
+            "English",
+            "Japanese",
+            "Korean",
+            "Spanish",
+            "Portuguese",
+            "German",
+            "Russian",
+            "Arabic",
+            "Simplified Chinese",
+            "Traditional Chinese"
+          ]
+        }
+      }
+    },
+    {
+      "path": "public/pt/index.html",
+      "blobSha": "5b6c610f1e0a1dea0f3d46b192914c5ee67a6183",
+      "organizationSchema": {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://electricfoodwaste.com/#organization",
+        "name": "Electric Food Waste Disposers",
+        "alternateName": "义乌市飞浦星日用品有限公司",
+        "url": "https://electricfoodwaste.com/",
+        "description": "Manufacturer of electric kitchen food waste dryers using heating and drying technology for volume and weight reduction, with B2B OEM and ODM cooperation.",
+        "knowsAbout": [
+          "Electric food waste dryers",
+          "Kitchen food waste drying",
+          "Food waste volume reduction",
+          "OEM manufacturing",
+          "ODM customization"
+        ],
+        "areaServed": "Worldwide",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "Sales inquiries",
+          "email": "zhongyuwang786@gmail.com",
+          "telephone": "+86 15820479535",
+          "availableLanguage": [
+            "English",
+            "Japanese",
+            "Korean",
+            "Spanish",
+            "Portuguese",
+            "German",
+            "Russian",
+            "Arabic",
+            "Simplified Chinese",
+            "Traditional Chinese"
+          ]
+        }
+      }
+    },
+    {
+      "path": "public/de/index.html",
+      "blobSha": "f472001ab4a5d21b2a3caf658d02d828d782f3bf",
+      "organizationSchema": {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://electricfoodwaste.com/#organization",
+        "name": "Electric Food Waste Disposers",
+        "alternateName": "义乌市飞浦星日用品有限公司",
+        "url": "https://electricfoodwaste.com/",
+        "description": "Manufacturer of electric kitchen food waste dryers using heating and drying technology for volume and weight reduction, with B2B OEM and ODM cooperation.",
+        "knowsAbout": [
+          "Electric food waste dryers",
+          "Kitchen food waste drying",
+          "Food waste volume reduction",
+          "OEM manufacturing",
+          "ODM customization"
+        ],
+        "areaServed": "Worldwide",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "Sales inquiries",
+          "email": "zhongyuwang786@gmail.com",
+          "telephone": "+86 15820479535",
+          "availableLanguage": [
+            "English",
+            "Japanese",
+            "Korean",
+            "Spanish",
+            "Portuguese",
+            "German",
+            "Russian",
+            "Arabic",
+            "Simplified Chinese",
+            "Traditional Chinese"
+          ]
+        }
+      }
+    },
+    {
+      "path": "public/ru/index.html",
+      "blobSha": "ef2287e62c9bd71b26e9a9b5e80d6ad370330362",
+      "organizationSchema": {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://electricfoodwaste.com/#organization",
+        "name": "Electric Food Waste Disposers",
+        "alternateName": "义乌市飞浦星日用品有限公司",
+        "url": "https://electricfoodwaste.com/",
+        "description": "Manufacturer of electric kitchen food waste dryers using heating and drying technology for volume and weight reduction, with B2B OEM and ODM cooperation.",
+        "knowsAbout": [
+          "Electric food waste dryers",
+          "Kitchen food waste drying",
+          "Food waste volume reduction",
+          "OEM manufacturing",
+          "ODM customization"
+        ],
+        "areaServed": "Worldwide",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "Sales inquiries",
+          "email": "zhongyuwang786@gmail.com",
+          "telephone": "+86 15820479535",
+          "availableLanguage": [
+            "English",
+            "Japanese",
+            "Korean",
+            "Spanish",
+            "Portuguese",
+            "German",
+            "Russian",
+            "Arabic",
+            "Simplified Chinese",
+            "Traditional Chinese"
+          ]
+        }
+      }
+    },
+    {
+      "path": "public/ar/index.html",
+      "blobSha": "5a42f9c27fa134ff0de426ee1177a963ce93bcc8",
+      "organizationSchema": {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://electricfoodwaste.com/#organization",
+        "name": "Electric Food Waste Disposers",
+        "alternateName": "义乌市飞浦星日用品有限公司",
+        "url": "https://electricfoodwaste.com/",
+        "description": "Manufacturer of electric kitchen food waste dryers using heating and drying technology for volume and weight reduction, with B2B OEM and ODM cooperation.",
+        "knowsAbout": [
+          "Electric food waste dryers",
+          "Kitchen food waste drying",
+          "Food waste volume reduction",
+          "OEM manufacturing",
+          "ODM customization"
+        ],
+        "areaServed": "Worldwide",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "Sales inquiries",
+          "email": "zhongyuwang786@gmail.com",
+          "telephone": "+86 15820479535",
+          "availableLanguage": [
+            "English",
+            "Japanese",
+            "Korean",
+            "Spanish",
+            "Portuguese",
+            "German",
+            "Russian",
+            "Arabic",
+            "Simplified Chinese",
+            "Traditional Chinese"
+          ]
+        }
+      }
+    },
+    {
+      "path": "public/zh-cn/index.html",
+      "blobSha": "227a642821109f5afffeb731c6f5f51bb2977845",
+      "organizationSchema": {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://electricfoodwaste.com/#organization",
+        "name": "Electric Food Waste Disposers",
+        "alternateName": "义乌市飞浦星日用品有限公司",
+        "url": "https://electricfoodwaste.com/",
+        "description": "Manufacturer of electric kitchen food waste dryers using heating and drying technology for volume and weight reduction, with B2B OEM and ODM cooperation.",
+        "knowsAbout": [
+          "Electric food waste dryers",
+          "Kitchen food waste drying",
+          "Food waste volume reduction",
+          "OEM manufacturing",
+          "ODM customization"
+        ],
+        "areaServed": "Worldwide",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "Sales inquiries",
+          "email": "zhongyuwang786@gmail.com",
+          "telephone": "+86 15820479535",
+          "availableLanguage": [
+            "English",
+            "Japanese",
+            "Korean",
+            "Spanish",
+            "Portuguese",
+            "German",
+            "Russian",
+            "Arabic",
+            "Simplified Chinese",
+            "Traditional Chinese"
+          ]
+        }
+      }
+    }
+  ]
+}
