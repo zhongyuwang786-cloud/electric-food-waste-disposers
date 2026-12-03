@@ -1,4 +1,5 @@
 import { ensureAnalyticsSchema } from "./api/_analytics.js";
+import { recordVisitor, visitorBlockResponse } from "./api/_visitors.js";
 
 const aiBots = [
   ["GPTBot", /GPTBot/i], ["OAI-SearchBot", /OAI-SearchBot/i], ["ChatGPT-User", /ChatGPT-User/i],
@@ -76,6 +77,8 @@ async function record(request, response, env) {
 const countryLocales={JP:"ja",KR:"ko",ES:"es",PT:"pt",BR:"pt",DE:"de",RU:"ru",CN:"zh-cn",TW:"zh-tw",HK:"zh-tw",MX:"es",AR:"es",CL:"es",CO:"es",PE:"es",VE:"es",EC:"es",GT:"es",CU:"es",DO:"es",HN:"es",PY:"es",UY:"es",BO:"es",CR:"es",PA:"es",SV:"es",NI:"es",PR:"es",SA:"ar",AE:"ar",QA:"ar",KW:"ar",BH:"ar",OM:"ar",EG:"ar",JO:"ar",LB:"ar",MA:"ar",DZ:"ar",TN:"ar"};
 export async function onRequest(context) {
   const request=context.request,url=new URL(request.url),ua=request.headers.get("User-Agent")||"";
+  const blocked=await visitorBlockResponse(request,context.env);
+  if(blocked)return blocked;
   if(request.method==="GET"&&url.pathname==="/"&&url.searchParams.get("choose-language")!=="1"&&!aiBots.some(([,pattern])=>pattern.test(ua))&&!searchBots.some(([,pattern])=>pattern.test(ua))){
     url.pathname="/"+(countryLocales[request.cf?.country||""]||"en")+"/";
     const response=new Response(null,{status:302,headers:{"Location":url.toString(),"Cache-Control":"private, no-store"}});
@@ -84,5 +87,6 @@ export async function onRequest(context) {
   }
   const response=await context.next();
   context.waitUntil(record(request,response,context.env));
+  context.waitUntil(recordVisitor(request,context.env));
   return response;
 }
