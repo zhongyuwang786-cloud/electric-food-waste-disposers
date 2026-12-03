@@ -83,6 +83,7 @@ export async function onRequest(context) {
     url.pathname="/"+(countryLocales[request.cf?.country||""]||"en")+"/";
     const response=new Response(null,{status:302,headers:{"Location":url.toString(),"Cache-Control":"private, no-store"}});
     context.waitUntil(record(request,response,context.env));
+    context.waitUntil(recordVisitor(request,context.env));
     return response;
   }
   const response=await context.next();
