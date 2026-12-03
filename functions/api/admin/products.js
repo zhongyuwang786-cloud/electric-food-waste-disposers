@@ -1,4 +1,5 @@
 import { requireAdmin } from "../_admin-auth.js";
+import { notifyIndexNow, productIndexNowUrls } from "../../_indexnow.js";
 
 const headers = { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" };
 const json = (status, body) => new Response(JSON.stringify(body), { status, headers });
@@ -73,7 +74,9 @@ export async function onRequestPatch({ request, env }) {
 
   if (data?.action === "unpublish") {
     try {
+      const row = await env.DB.prepare("SELECT slug FROM products WHERE id = ?").bind(id).first();
       await env.DB.prepare("UPDATE products SET published_at = NULL, updated_at = datetime('now') WHERE id = ?").bind(id).run();
+      if (row?.slug) await notifyIndexNow(productIndexNowUrls(row.slug));
       return json(200, { ok: true, id, published: false });
     } catch {
       return json(500, { ok: false, error: "Could not unpublish product." });
@@ -105,6 +108,7 @@ export async function onRequestPatch({ request, env }) {
       });
       if (missing.length) return json(400, { ok: false, error: "以下语言缺少标题、详情或 SEO 译文，暂不能发布：" + missing.join(", ") });
       await env.DB.prepare("UPDATE products SET status = 'draft', published_at = datetime('now'), updated_at = datetime('now') WHERE id = ?").bind(id).run();
+      await notifyIndexNow(productIndexNowUrls(row.slug));
       return json(200, { ok: true, id, published: true });
     } catch (error) {
       console.error("Admin product publish failed");
@@ -133,10 +137,14 @@ export async function onRequestPatch({ request, env }) {
     if (translationsJson.length > 100000) return json(413, { ok: false, error: "Translation data is too large." });
   }
   try {
+    const old = await env.DB.prepare("SELECT slug, published_at FROM products WHERE id = ?").bind(id).first();
     const result = await env.DB.prepare(
       "UPDATE products SET slug = ?, title_en = ?, summary_en = ?, description_en = ?, image_url = ?, seo_title_en = ?, seo_description_en = ?, status = ?, published_at = CASE WHEN ? = 'archived' THEN NULL ELSE published_at END, translations_json = COALESCE(?, translations_json), updated_at = datetime('now') WHERE id = ?"
     ).bind(fields.slug, fields.title_en, fields.summary_en, fields.description_en, fields.image_url, fields.seo_title_en, fields.seo_description_en, status, status, translationsJson, id).run();
     if (!result.meta?.changes) return json(404, { ok: false, error: "Product not found." });
+    if (old?.published_at) {
+      await notifyIndexNow([...productIndexNowUrls(old.slug), ...productIndexNowUrls(fields.slug)]);
+    }
     return json(200, { ok: true, id, status });
   } catch (error) {
     if (String(error?.message || "").toLowerCase().includes("unique")) return json(409, { ok: false, error: "This product slug already exists." });
