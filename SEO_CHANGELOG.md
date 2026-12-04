@@ -3143,3 +3143,18 @@
 - Files: `public/zh-cn/index.html`; pre-change backup at `SEO-BACKUPS/2026-12-04/pre-homepage-resource-link-fix/zh-cn-index.html.before`.
 - Validation: Source check confirms the obsolete URL was replaced by the current locale URL. Production response and localized article availability remain subject to live verification.
 - Deployment: Pending Cloudflare Pages deployment confirmation.
+
+
+## SEO-0239 — Improve static discoverability of the English knowledge center
+
+- Date: 2026-12-04
+- Page/language: https://electricfoodwaste.com/en/resources/ (English only)
+- Change type: Static content / internal linking / AI crawler discoverability
+- Finding: The static HTML contained only three short article cards (67 words in the non-JavaScript crawl); the remaining published article cards were injected by `/resources.js` from `/api/resources`. This made the page appear thin to crawlers that do not render JavaScript.
+- Change: Expanded the static HTML with a useful buyer-focused introduction and seven curated links covering technical operation, process comparison, OEM/ODM, private-label sourcing, supplier selection, bulk-order planning and supplier comparison.
+- Dynamic behavior: Updated `public/resources.js` to skip articles already present in the static HTML, preventing duplicate cards for human visitors while continuing to load the remaining published articles.
+- Important URL clarification: The existing `/en/resources/oem-odm-food-waste-dryer-buyers-guide/` article is a separate live published article (HTTP 200 in the completed crawl), not a dead URL. The newer `/en/resources/private-label-food-waste-dryers/` is a distinct article. Both are retained and linked according to their different buyer intents.
+- Pre-change backups: `SEO-BACKUPS/2026-12-04/pre-knowledge-center-static-discovery/en-resources-index.html.before`; `SEO-BACKUPS/2026-12-04/pre-knowledge-center-static-discovery/resources.js.before`.
+- Validation: Source-level check only before deployment. Re-crawl the page without JavaScript after production deployment to confirm the expanded static content is visible; confirm the dynamic article list still loads without duplicate cards.
+- Scope: English knowledge center only. No article content, D1 records, specifications, certifications or commercial terms changed.
+- Deployment: Pending Cloudflare Pages production deployment.
