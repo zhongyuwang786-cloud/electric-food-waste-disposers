@@ -3171,3 +3171,11 @@
 - Pre-change backup: `SEO-BACKUPS/2026-12-04/pre-llms-buyer-guide-links/llms.txt.before`.
 - Validation: Source-level URL check only. Confirm production deployment and sitemap response after release.
 - Deployment: Pending Cloudflare Pages production deployment.
+
+
+## SEO-0241 — Clarify status of the former OEM/ODM guide URL
+
+- Date: 2026-12-04
+- Finding: The completed English static crawl returned HTTP 200 for `/en/resources/oem-odm-food-waste-dryer-buyers-guide/`, with 1,001 words, indexable status and sitemap presence. This confirms it is a live, separate OEM/ODM article, not a dead or missing URL.
+- Clarification: The homepage links were intentionally redirected to the distinct `/en/resources/private-label-food-waste-dryers/` article to match the private-label sourcing intent. The existing OEM/ODM article remains available and is retained in the knowledge center and `llms.txt`.
+- Scope: Documentation clarification only; no public page, URL, article or D1 record changed.
