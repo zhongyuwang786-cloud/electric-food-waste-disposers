@@ -3031,3 +3031,115 @@
 - Files: `public/en/index.html`; pre-change backup at `SEO-BACKUPS/2026-12-04/pre-en-homepage-resource-link-fix/public-en-index.html.before`.
 - Validation: Source check confirms both former links replaced and two links point to the current slug. Production URL response and redirect behavior are not independently verified here.
 - Deployment: Pending Cloudflare Pages deployment confirmation.
+
+
+## SEO-0231 — Correct ja homepage buyer-guide link
+
+- Date: 2026-12-04
+- Page/language: https://electricfoodwaste.com/ja/ (ja only)
+- Change type: Internal linking / content discovery
+- Before: The homepage resource link pointed to the obsolete slug `/ja/resources/oem-odm-food-waste-dryer-buyers-guide/`.
+- After: The link now points to the current published buyer guide `/ja/resources/private-label-food-waste-dryers/`.
+- Target intent: private-label food waste dryer sourcing; OEM/ODM buyer guide.
+- Reason: Align the homepage's internal link with the confirmed current article slug; the route has no dedicated redirect for the obsolete slug.
+- Files: `public/ja/index.html`; pre-change backup at `SEO-BACKUPS/2026-12-04/pre-homepage-resource-link-fix/ja-index.html.before`.
+- Validation: Source check confirms the obsolete URL was replaced by the current locale URL. Production response and localized article availability remain subject to live verification.
+- Deployment: Pending Cloudflare Pages deployment confirmation.
+
+
+## SEO-0232 — Correct ko homepage buyer-guide link
+
+- Date: 2026-12-04
+- Page/language: https://electricfoodwaste.com/ko/ (ko only)
+- Change type: Internal linking / content discovery
+- Before: The homepage resource link pointed to the obsolete slug `/ko/resources/oem-odm-food-waste-dryer-buyers-guide/`.
+- After: The link now points to the current published buyer guide `/ko/resources/private-label-food-waste-dryers/`.
+- Target intent: private-label food waste dryer sourcing; OEM/ODM buyer guide.
+- Reason: Align the homepage's internal link with the confirmed current article slug; the route has no dedicated redirect for the obsolete slug.
+- Files: `public/ko/index.html`; pre-change backup at `SEO-BACKUPS/2026-12-04/pre-homepage-resource-link-fix/ko-index.html.before`.
+- Validation: Source check confirms the obsolete URL was replaced by the current locale URL. Production response and localized article availability remain subject to live verification.
+- Deployment: Pending Cloudflare Pages deployment confirmation.
+
+
+## SEO-0233 — Correct es homepage buyer-guide link
+
+- Date: 2026-12-04
+- Page/language: https://electricfoodwaste.com/es/ (es only)
+- Change type: Internal linking / content discovery
+- Before: The homepage resource link pointed to the obsolete slug `/es/resources/oem-odm-food-waste-dryer-buyers-guide/`.
+- After: The link now points to the current published buyer guide `/es/resources/private-label-food-waste-dryers/`.
+- Target intent: private-label food waste dryer sourcing; OEM/ODM buyer guide.
+- Reason: Align the homepage's internal link with the confirmed current article slug; the route has no dedicated redirect for the obsolete slug.
+- Files: `public/es/index.html`; pre-change backup at `SEO-BACKUPS/2026-12-04/pre-homepage-resource-link-fix/es-index.html.before`.
+- Validation: Source check confirms the obsolete URL was replaced by the current locale URL. Production response and localized article availability remain subject to live verification.
+- Deployment: Pending Cloudflare Pages deployment confirmation.
+
+
+## SEO-0234 — Correct pt homepage buyer-guide link
+
+- Date: 2026-12-04
+- Page/language: https://electricfoodwaste.com/pt/ (pt only)
+- Change type: Internal linking / content discovery
+- Before: The homepage resource link pointed to the obsolete slug `/pt/resources/oem-odm-food-waste-dryer-buyers-guide/`.
+- After: The link now points to the current published buyer guide `/pt/resources/private-label-food-waste-dryers/`.
+- Target intent: private-label food waste dryer sourcing; OEM/ODM buyer guide.
+- Reason: Align the homepage's internal link with the confirmed current article slug; the route has no dedicated redirect for the obsolete slug.
+- Files: `public/pt/index.html`; pre-change backup at `SEO-BACKUPS/2026-12-04/pre-homepage-resource-link-fix/pt-index.html.before`.
+- Validation: Source check confirms the obsolete URL was replaced by the current locale URL. Production response and localized article availability remain subject to live verification.
+- Deployment: Pending Cloudflare Pages deployment confirmation.
+
+
+## SEO-0235 — Correct de homepage buyer-guide link
+
+- Date: 2026-12-04
+- Page/language: https://electricfoodwaste.com/de/ (de only)
+- Change type: Internal linking / content discovery
+- Before: The homepage resource link pointed to the obsolete slug `/de/resources/oem-odm-food-waste-dryer-buyers-guide/`.
+- After: The link now points to the current published buyer guide `/de/resources/private-label-food-waste-dryers/`.
+- Target intent: private-label food waste dryer sourcing; OEM/ODM buyer guide.
+- Reason: Align the homepage's internal link with the confirmed current article slug; the route has no dedicated redirect for the obsolete slug.
+- Files: `public/de/index.html`; pre-change backup at `SEO-BACKUPS/2026-12-04/pre-homepage-resource-link-fix/de-index.html.before`.
+- Validation: Source check confirms the obsolete URL was replaced by the current locale URL. Production response and localized article availability remain subject to live verification.
+- Deployment: Pending Cloudflare Pages deployment confirmation.
+
+
+## SEO-0236 — Correct ru homepage buyer-guide link
+
+- Date: 2026-12-04
+- Page/language: https://electricfoodwaste.com/ru/ (ru only)
+- Change type: Internal linking / content discovery
+- Before: The homepage resource link pointed to the obsolete slug `/ru/resources/oem-odm-food-waste-dryer-buyers-guide/`.
+- After: The link now points to the current published buyer guide `/ru/resources/private-label-food-waste-dryers/`.
+- Target intent: private-label food waste dryer sourcing; OEM/ODM buyer guide.
+- Reason: Align the homepage's internal link with the confirmed current article slug; the route has no dedicated redirect for the obsolete slug.
+- Files: `public/ru/index.html`; pre-change backup at `SEO-BACKUPS/2026-12-04/pre-homepage-resource-link-fix/ru-index.html.before`.
+- Validation: Source check confirms the obsolete URL was replaced by the current locale URL. Production response and localized article availability remain subject to live verification.
+- Deployment: Pending Cloudflare Pages deployment confirmation.
+
+
+## SEO-0237 — Correct ar homepage buyer-guide link
+
+- Date: 2026-12-04
+- Page/language: https://electricfoodwaste.com/ar/ (ar only)
+- Change type: Internal linking / content discovery
+- Before: The homepage resource link pointed to the obsolete slug `/ar/resources/oem-odm-food-waste-dryer-buyers-guide/`.
+- After: The link now points to the current published buyer guide `/ar/resources/private-label-food-waste-dryers/`.
+- Target intent: private-label food waste dryer sourcing; OEM/ODM buyer guide.
+- Reason: Align the homepage's internal link with the confirmed current article slug; the route has no dedicated redirect for the obsolete slug.
+- Files: `public/ar/index.html`; pre-change backup at `SEO-BACKUPS/2026-12-04/pre-homepage-resource-link-fix/ar-index.html.before`.
+- Validation: Source check confirms the obsolete URL was replaced by the current locale URL. Production response and localized article availability remain subject to live verification.
+- Deployment: Pending Cloudflare Pages deployment confirmation.
+
+
+## SEO-0238 — Correct zh-cn homepage buyer-guide link
+
+- Date: 2026-12-04
+- Page/language: https://electricfoodwaste.com/zh-cn/ (zh-cn only)
+- Change type: Internal linking / content discovery
+- Before: The homepage resource link pointed to the obsolete slug `/zh-cn/resources/oem-odm-food-waste-dryer-buyers-guide/`.
+- After: The link now points to the current published buyer guide `/zh-cn/resources/private-label-food-waste-dryers/`.
+- Target intent: private-label food waste dryer sourcing; OEM/ODM buyer guide.
+- Reason: Align the homepage's internal link with the confirmed current article slug; the route has no dedicated redirect for the obsolete slug.
+- Files: `public/zh-cn/index.html`; pre-change backup at `SEO-BACKUPS/2026-12-04/pre-homepage-resource-link-fix/zh-cn-index.html.before`.
+- Validation: Source check confirms the obsolete URL was replaced by the current locale URL. Production response and localized article availability remain subject to live verification.
+- Deployment: Pending Cloudflare Pages deployment confirmation.
