@@ -2995,3 +2995,11 @@
 - Pre-change backup: `SEO-BACKUPS/2026-11-28/pre-public-llms-legal-name-removal.json`.
 - No product, certification, technical specification or commercial terms were changed.
 - Production deployment remains pending PR merge.
+
+
+## SEO-0228 — 2026-12-04 — Remove outdated legal-name alias from Organization structured data
+- Removed the outdated Yiwu company-name `alternateName` from the public Organization JSON-LD on the nine reviewed localized homepages: en, ja, ko, es, pt, de, ru, ar and zh-cn.
+- Retained the confirmed public brand name `Electric Food Waste Disposers` and the stable Organization `@id`; did not substitute another legal entity name because the exact public legal-name relationship has not been approved for disclosure.
+- Traditional Chinese (zh-tw) was not inspected or modified.
+- Pre-change backup: `SEO-BACKUPS/2026-12-04/pre-org-schema-alternate-name-removal.json`.
+- No product facts, certifications, customer relationships, commercial terms or contact details were changed. No production deployment performed.
