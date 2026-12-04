@@ -3003,3 +3003,17 @@
 - Traditional Chinese (zh-tw) was not inspected or modified.
 - Pre-change backup: `SEO-BACKUPS/2026-12-04/pre-org-schema-alternate-name-removal.json`.
 - No product facts, certifications, customer relationships, commercial terms or contact details were changed. No production deployment performed.
+
+
+## SEO-0229 — Add a descriptive H1 to the English homepage
+
+- Date: 2026-12-04
+- Page/language: https://electricfoodwaste.com/en/ (English only)
+- Change type: On-page structure / GEO clarity
+- Before: The English homepage had no H1 element; the existing trust-strip tagline was a span.
+- After: Replaced that visible tagline with one H1: “Dry Food Waste Processor Manufacturer for Global Brands”. Added restrained page-local styling to preserve the existing trust-strip layout.
+- Target intent: dry food waste processor manufacturer; B2B brand and importer sourcing.
+- Reason: Give the English homepage one clear, visible primary heading that identifies the product category and manufacturer role.
+- Files: `public/en/index.html`; pre-change backup at `SEO-BACKUPS/2026-12-04/pre-en-homepage-h1/public-en-index.html.before`.
+- Validation: Source-level check confirms one H1 and valid existing Organization JSON-LD. Production rendering and deployment remain pending.
+- Deployment: Pending Cloudflare Pages production deployment confirmation.
