@@ -3179,3 +3179,19 @@
 - Finding: The completed English static crawl returned HTTP 200 for `/en/resources/oem-odm-food-waste-dryer-buyers-guide/`, with 1,001 words, indexable status and sitemap presence. This confirms it is a live, separate OEM/ODM article, not a dead or missing URL.
 - Clarification: The homepage links were intentionally redirected to the distinct `/en/resources/private-label-food-waste-dryers/` article to match the private-label sourcing intent. The existing OEM/ODM article remains available and is retained in the knowledge center and `llms.txt`.
 - Scope: Documentation clarification only; no public page, URL, article or D1 record changed.
+
+
+## SEO-0242 — 精简英文产品页与 OEM/ODM 指南元数据
+
+- 日期：2026-12-04
+- 页面/语言：英文；/en/products/digital-display/、/en/products/white-top-opening/、/en/resources/oem-odm-food-waste-dryer-buyers-guide/
+- 修改类别：Meta Description 精简；OEM/ODM 指南 Title 精简；同步对应 Open Graph 描述/标题及 Product/Article 结构化数据描述（适用处）。
+- 修改前：两条产品页描述分别为 163、165 字符；OEM/ODM 指南标题 87 字符、描述 194 字符。
+- 修改后：产品页描述分别改为 “Digital-display food waste dryer for brands and importers. Discuss OEM/ODM customization; confirm specifications for your target market.” 和 “White top-opening food waste dryer for brands and importers. Discuss OEM/ODM options; confirm specifications for your target market.”；指南标题改为 “OEM/ODM Food Waste Dryer Buyer Guide”，描述改为 “OEM/ODM guide for food waste dryer brands and importers. Review customization, samples, MOQ and factory inspection before ordering.”
+- 目标关键词/搜索意图：food waste dryer、OEM/ODM food waste dryer、digital-display food waste dryer、white top-opening food waste dryer；B2B 品牌商与进口商采购意图。
+- 修改原因：减少截断风险，保留产品识别、OEM/ODM 合作意图和采购受众；不加入未经确认的产品规格或性能承诺。
+- 涉及文件：`public/en/products/digital-display/index.html`、`public/en/products/white-top-opening/index.html`、`public/en/resources/oem-odm-food-waste-dryer-buyers-guide/index.html`。
+- 修改前备份：`SEO-BACKUPS/2026-12-04/pre-meta-title-description-trim/` 下对应三个 `.before` 文件。
+- 验证方式与结果：已核对原始 HTML 中的 meta description、Open Graph 与结构化数据字段并进行同值同步；提交后需由新一轮静态审计确认线上抓取结果。
+- 部署状态：GitHub 已提交；Cloudflare Pages 部署与线上验证待用户确认。
+- 备注：本条仅处理审计发现中可直接从静态 HTML 管理的 2 条产品页描述和 1 篇静态 OEM/ODM 指南；其余 6 条文章描述及 3 条文章标题由 D1 blog_posts 数据驱动，未在本次静态文件修改中触碰。
