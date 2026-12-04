@@ -3158,3 +3158,16 @@
 - Validation: Source-level check only before deployment. Re-crawl the page without JavaScript after production deployment to confirm the expanded static content is visible; confirm the dynamic article list still loads without duplicate cards.
 - Scope: English knowledge center only. No article content, D1 records, specifications, certifications or commercial terms changed.
 - Deployment: Pending Cloudflare Pages production deployment.
+
+
+## SEO-0240 — Add current English buyer decision guides to llms.txt
+
+- Date: 2026-12-04
+- File: `public/llms.txt`
+- Change type: AI-readable resource discovery
+- Added four verified English article URLs covering private-label sourcing, supplier selection, bulk-order preparation and supplier comparison beyond price.
+- Kept the existing OEM/ODM buyer guide entry; it is a separate live article, not an obsolete duplicate of the private-label guide.
+- No technical specifications, certifications, customer relationships or commercial terms were added.
+- Pre-change backup: `SEO-BACKUPS/2026-12-04/pre-llms-buyer-guide-links/llms.txt.before`.
+- Validation: Source-level URL check only. Confirm production deployment and sitemap response after release.
+- Deployment: Pending Cloudflare Pages production deployment.
