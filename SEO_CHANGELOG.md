@@ -3017,3 +3017,17 @@
 - Files: `public/en/index.html`; pre-change backup at `SEO-BACKUPS/2026-12-04/pre-en-homepage-h1/public-en-index.html.before`.
 - Validation: Source-level check confirms one H1 and valid existing Organization JSON-LD. Production rendering and deployment remain pending.
 - Deployment: Pending Cloudflare Pages production deployment confirmation.
+
+
+## SEO-0230 — Correct English homepage buyer-guide links
+
+- Date: 2026-12-04
+- Page/language: https://electricfoodwaste.com/en/ (English only)
+- Change type: Internal linking / content discovery
+- Before: Two homepage resource cards linked to the obsolete slug `/en/resources/oem-odm-food-waste-dryer-buyers-guide/`.
+- After: Both links now point to the current published buyer guide `/en/resources/private-label-food-waste-dryers/`.
+- Target intent: private-label food waste dryer sourcing; OEM/ODM buyer guide.
+- Reason: Keep homepage discovery links aligned with the confirmed current published resource URL and avoid sending users/crawlers to an obsolete slug.
+- Files: `public/en/index.html`; pre-change backup at `SEO-BACKUPS/2026-12-04/pre-en-homepage-resource-link-fix/public-en-index.html.before`.
+- Validation: Source check confirms both former links replaced and two links point to the current slug. Production URL response and redirect behavior are not independently verified here.
+- Deployment: Pending Cloudflare Pages deployment confirmation.
