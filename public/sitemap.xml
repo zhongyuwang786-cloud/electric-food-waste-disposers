@@ -1,7 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://electricfoodwaste.com/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://electricfoodwaste.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://electricfoodwaste.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://electricfoodwaste.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://electricfoodwaste.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://electricfoodwaste.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/"/>
+  </url>
 <url>
     <loc>https://electricfoodwaste.com/zh-cn/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/"/>
@@ -12,10 +28,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://electricfoodwaste.com/de/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://electricfoodwaste.com/ru/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://electricfoodwaste.com/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/"/>
   </url>
 <url>
     <loc>https://electricfoodwaste.com/zh-cn/products/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/products/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/products/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/"/>
@@ -30,6 +47,7 @@
   </url>
 <url>
     <loc>https://electricfoodwaste.com/zh-cn/oem-odm/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/oem-odm/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/oem-odm/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/oem-odm/"/>
@@ -44,6 +62,7 @@
   </url>
 <url>
     <loc>https://electricfoodwaste.com/zh-cn/factory/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/factory/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/factory/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/factory/"/>
@@ -58,6 +77,7 @@
   </url>
 <url>
     <loc>https://electricfoodwaste.com/zh-tw/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/"/>
@@ -68,10 +88,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://electricfoodwaste.com/de/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://electricfoodwaste.com/ru/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://electricfoodwaste.com/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/"/>
   </url>
 <url>
     <loc>https://electricfoodwaste.com/zh-tw/products/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/products/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/products/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/"/>
@@ -86,6 +107,7 @@
   </url>
 <url>
     <loc>https://electricfoodwaste.com/zh-tw/oem-odm/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/oem-odm/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/oem-odm/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/oem-odm/"/>
@@ -100,6 +122,7 @@
   </url>
 <url>
     <loc>https://electricfoodwaste.com/zh-tw/factory/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/factory/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/factory/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/factory/"/>
@@ -114,6 +137,7 @@
   </url>
 <url>
     <loc>https://electricfoodwaste.com/en/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/"/>
@@ -124,10 +148,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://electricfoodwaste.com/de/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://electricfoodwaste.com/ru/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://electricfoodwaste.com/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/"/>
   </url>
 <url>
     <loc>https://electricfoodwaste.com/en/products/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/products/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/products/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/"/>
@@ -142,6 +167,7 @@
   </url>
 <url>
     <loc>https://electricfoodwaste.com/en/oem-odm/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/oem-odm/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/oem-odm/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/oem-odm/"/>
@@ -156,6 +182,7 @@
   </url>
 <url>
     <loc>https://electricfoodwaste.com/en/factory/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/factory/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/factory/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/factory/"/>
@@ -170,6 +197,7 @@
   </url>
 <url>
     <loc>https://electricfoodwaste.com/ja/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/"/>
@@ -180,10 +208,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://electricfoodwaste.com/de/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://electricfoodwaste.com/ru/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://electricfoodwaste.com/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/"/>
   </url>
 <url>
     <loc>https://electricfoodwaste.com/ja/products/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/products/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/products/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/"/>
@@ -198,6 +227,7 @@
   </url>
 <url>
     <loc>https://electricfoodwaste.com/ja/oem-odm/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/oem-odm/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/oem-odm/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/oem-odm/"/>
@@ -212,6 +242,7 @@
   </url>
 <url>
     <loc>https://electricfoodwaste.com/ja/factory/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/factory/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/factory/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/factory/"/>
@@ -226,6 +257,7 @@
   </url>
 <url>
     <loc>https://electricfoodwaste.com/ko/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/"/>
@@ -236,10 +268,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://electricfoodwaste.com/de/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://electricfoodwaste.com/ru/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://electricfoodwaste.com/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/"/>
   </url>
 <url>
     <loc>https://electricfoodwaste.com/ko/products/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/products/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/products/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/"/>
@@ -254,6 +287,7 @@
   </url>
 <url>
     <loc>https://electricfoodwaste.com/ko/oem-odm/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/oem-odm/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/oem-odm/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/oem-odm/"/>
@@ -268,6 +302,7 @@
   </url>
 <url>
     <loc>https://electricfoodwaste.com/ko/factory/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/factory/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/factory/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/factory/"/>
@@ -282,6 +317,7 @@
   </url>
 <url>
     <loc>https://electricfoodwaste.com/es/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/"/>
@@ -292,10 +328,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://electricfoodwaste.com/de/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://electricfoodwaste.com/ru/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://electricfoodwaste.com/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/"/>
   </url>
 <url>
     <loc>https://electricfoodwaste.com/es/products/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/products/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/products/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/"/>
@@ -310,6 +347,7 @@
   </url>
 <url>
     <loc>https://electricfoodwaste.com/es/oem-odm/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/oem-odm/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/oem-odm/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/oem-odm/"/>
@@ -324,6 +362,7 @@
   </url>
 <url>
     <loc>https://electricfoodwaste.com/es/factory/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/factory/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/factory/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/factory/"/>
@@ -338,6 +377,7 @@
   </url>
 <url>
     <loc>https://electricfoodwaste.com/pt/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/"/>
@@ -348,10 +388,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://electricfoodwaste.com/de/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://electricfoodwaste.com/ru/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://electricfoodwaste.com/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/"/>
   </url>
 <url>
     <loc>https://electricfoodwaste.com/pt/products/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/products/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/products/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/"/>
@@ -366,6 +407,7 @@
   </url>
 <url>
     <loc>https://electricfoodwaste.com/pt/oem-odm/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/oem-odm/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/oem-odm/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/oem-odm/"/>
@@ -380,6 +422,7 @@
   </url>
 <url>
     <loc>https://electricfoodwaste.com/pt/factory/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/factory/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/factory/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/factory/"/>
@@ -394,6 +437,7 @@
   </url>
 <url>
     <loc>https://electricfoodwaste.com/de/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/"/>
@@ -404,10 +448,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://electricfoodwaste.com/de/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://electricfoodwaste.com/ru/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://electricfoodwaste.com/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/"/>
   </url>
 <url>
     <loc>https://electricfoodwaste.com/de/products/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/products/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/products/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/"/>
@@ -422,6 +467,7 @@
   </url>
 <url>
     <loc>https://electricfoodwaste.com/de/oem-odm/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/oem-odm/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/oem-odm/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/oem-odm/"/>
@@ -436,6 +482,7 @@
   </url>
 <url>
     <loc>https://electricfoodwaste.com/de/factory/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/factory/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/factory/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/factory/"/>
@@ -450,6 +497,7 @@
   </url>
 <url>
     <loc>https://electricfoodwaste.com/ru/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/"/>
@@ -460,10 +508,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://electricfoodwaste.com/de/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://electricfoodwaste.com/ru/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://electricfoodwaste.com/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/"/>
   </url>
 <url>
     <loc>https://electricfoodwaste.com/ru/products/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/products/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/products/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/"/>
@@ -478,6 +527,7 @@
   </url>
 <url>
     <loc>https://electricfoodwaste.com/ru/oem-odm/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/oem-odm/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/oem-odm/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/oem-odm/"/>
@@ -492,6 +542,7 @@
   </url>
 <url>
     <loc>https://electricfoodwaste.com/ru/factory/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/factory/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/factory/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/factory/"/>
@@ -506,6 +557,7 @@
   </url>
 <url>
     <loc>https://electricfoodwaste.com/ar/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/"/>
@@ -516,10 +568,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://electricfoodwaste.com/de/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://electricfoodwaste.com/ru/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://electricfoodwaste.com/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/"/>
   </url>
 <url>
     <loc>https://electricfoodwaste.com/ar/products/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/products/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/products/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/"/>
@@ -534,6 +587,7 @@
   </url>
 <url>
     <loc>https://electricfoodwaste.com/ar/oem-odm/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/oem-odm/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/oem-odm/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/oem-odm/"/>
@@ -548,6 +602,7 @@
   </url>
 <url>
     <loc>https://electricfoodwaste.com/ar/factory/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/factory/"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/factory/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/factory/"/>
@@ -560,8 +615,9 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://electricfoodwaste.com/ar/factory/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/factory/"/>
   </url>
-  <url>
+<url>
     <loc>https://electricfoodwaste.com/en/resources/how-food-waste-dryer-works/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/how-food-waste-dryer-works/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/how-food-waste-dryer-works/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/how-food-waste-dryer-works/"/>
@@ -574,8 +630,9 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/how-food-waste-dryer-works/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/how-food-waste-dryer-works/"/>
   </url>
-  <url>
+<url>
     <loc>https://electricfoodwaste.com/ja/resources/how-food-waste-dryer-works/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/how-food-waste-dryer-works/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/how-food-waste-dryer-works/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/how-food-waste-dryer-works/"/>
@@ -588,8 +645,9 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/how-food-waste-dryer-works/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/how-food-waste-dryer-works/"/>
   </url>
-  <url>
+<url>
     <loc>https://electricfoodwaste.com/ko/resources/how-food-waste-dryer-works/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/how-food-waste-dryer-works/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/how-food-waste-dryer-works/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/how-food-waste-dryer-works/"/>
@@ -602,8 +660,9 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/how-food-waste-dryer-works/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/how-food-waste-dryer-works/"/>
   </url>
-  <url>
+<url>
     <loc>https://electricfoodwaste.com/es/resources/how-food-waste-dryer-works/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/how-food-waste-dryer-works/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/how-food-waste-dryer-works/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/how-food-waste-dryer-works/"/>
@@ -616,8 +675,9 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/how-food-waste-dryer-works/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/how-food-waste-dryer-works/"/>
   </url>
-  <url>
+<url>
     <loc>https://electricfoodwaste.com/pt/resources/how-food-waste-dryer-works/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/how-food-waste-dryer-works/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/how-food-waste-dryer-works/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/how-food-waste-dryer-works/"/>
@@ -630,8 +690,9 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/how-food-waste-dryer-works/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/how-food-waste-dryer-works/"/>
   </url>
-  <url>
+<url>
     <loc>https://electricfoodwaste.com/en/resources/food-waste-dryer-vs-grinder/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/food-waste-dryer-vs-grinder/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/food-waste-dryer-vs-grinder/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/food-waste-dryer-vs-grinder/"/>
@@ -644,8 +705,9 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/food-waste-dryer-vs-grinder/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/food-waste-dryer-vs-grinder/"/>
   </url>
-  <url>
+<url>
     <loc>https://electricfoodwaste.com/ja/resources/food-waste-dryer-vs-grinder/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/food-waste-dryer-vs-grinder/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/food-waste-dryer-vs-grinder/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/food-waste-dryer-vs-grinder/"/>
@@ -658,8 +720,9 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/food-waste-dryer-vs-grinder/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/food-waste-dryer-vs-grinder/"/>
   </url>
-  <url>
+<url>
     <loc>https://electricfoodwaste.com/ko/resources/food-waste-dryer-vs-grinder/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/food-waste-dryer-vs-grinder/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/food-waste-dryer-vs-grinder/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/food-waste-dryer-vs-grinder/"/>
@@ -672,8 +735,9 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/food-waste-dryer-vs-grinder/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/food-waste-dryer-vs-grinder/"/>
   </url>
-  <url>
+<url>
     <loc>https://electricfoodwaste.com/es/resources/food-waste-dryer-vs-grinder/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/food-waste-dryer-vs-grinder/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/food-waste-dryer-vs-grinder/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/food-waste-dryer-vs-grinder/"/>
@@ -686,8 +750,9 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/food-waste-dryer-vs-grinder/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/food-waste-dryer-vs-grinder/"/>
   </url>
-  <url>
+<url>
     <loc>https://electricfoodwaste.com/pt/resources/food-waste-dryer-vs-grinder/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/food-waste-dryer-vs-grinder/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/food-waste-dryer-vs-grinder/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/food-waste-dryer-vs-grinder/"/>
@@ -700,8 +765,9 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/food-waste-dryer-vs-grinder/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/food-waste-dryer-vs-grinder/"/>
   </url>
-  <url>
+<url>
     <loc>https://electricfoodwaste.com/en/resources/oem-odm-food-waste-dryer-buyers-guide/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
@@ -714,8 +780,9 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
   </url>
-  <url>
+<url>
     <loc>https://electricfoodwaste.com/ja/resources/oem-odm-food-waste-dryer-buyers-guide/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
@@ -728,8 +795,9 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
   </url>
-  <url>
+<url>
     <loc>https://electricfoodwaste.com/ko/resources/oem-odm-food-waste-dryer-buyers-guide/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
@@ -742,8 +810,9 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
   </url>
-  <url>
+<url>
     <loc>https://electricfoodwaste.com/es/resources/oem-odm-food-waste-dryer-buyers-guide/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
@@ -756,8 +825,9 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
   </url>
-  <url>
+<url>
     <loc>https://electricfoodwaste.com/pt/resources/oem-odm-food-waste-dryer-buyers-guide/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
@@ -770,8 +840,9 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
   </url>
-  <url>
+<url>
     <loc>https://electricfoodwaste.com/de/resources/how-food-waste-dryer-works/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/how-food-waste-dryer-works/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/how-food-waste-dryer-works/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/how-food-waste-dryer-works/"/>
@@ -784,8 +855,9 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/how-food-waste-dryer-works/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/how-food-waste-dryer-works/"/>
   </url>
-  <url>
+<url>
     <loc>https://electricfoodwaste.com/de/resources/food-waste-dryer-vs-grinder/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/food-waste-dryer-vs-grinder/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/food-waste-dryer-vs-grinder/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/food-waste-dryer-vs-grinder/"/>
@@ -798,8 +870,9 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/food-waste-dryer-vs-grinder/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/food-waste-dryer-vs-grinder/"/>
   </url>
-  <url>
+<url>
     <loc>https://electricfoodwaste.com/de/resources/oem-odm-food-waste-dryer-buyers-guide/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
@@ -812,8 +885,9 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
   </url>
-  <url>
+<url>
     <loc>https://electricfoodwaste.com/ru/resources/how-food-waste-dryer-works/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/how-food-waste-dryer-works/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/how-food-waste-dryer-works/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/how-food-waste-dryer-works/"/>
@@ -826,8 +900,9 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/how-food-waste-dryer-works/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/how-food-waste-dryer-works/"/>
   </url>
-  <url>
+<url>
     <loc>https://electricfoodwaste.com/ru/resources/food-waste-dryer-vs-grinder/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/food-waste-dryer-vs-grinder/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/food-waste-dryer-vs-grinder/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/food-waste-dryer-vs-grinder/"/>
@@ -840,8 +915,9 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/food-waste-dryer-vs-grinder/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/food-waste-dryer-vs-grinder/"/>
   </url>
-  <url>
+<url>
     <loc>https://electricfoodwaste.com/ru/resources/oem-odm-food-waste-dryer-buyers-guide/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
@@ -854,8 +930,9 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
   </url>
-  <url>
+<url>
     <loc>https://electricfoodwaste.com/ar/resources/how-food-waste-dryer-works/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/how-food-waste-dryer-works/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/how-food-waste-dryer-works/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/how-food-waste-dryer-works/"/>
@@ -868,8 +945,9 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/how-food-waste-dryer-works/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/how-food-waste-dryer-works/"/>
   </url>
-  <url>
+<url>
     <loc>https://electricfoodwaste.com/ar/resources/food-waste-dryer-vs-grinder/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/food-waste-dryer-vs-grinder/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/food-waste-dryer-vs-grinder/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/food-waste-dryer-vs-grinder/"/>
@@ -882,8 +960,9 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/food-waste-dryer-vs-grinder/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/food-waste-dryer-vs-grinder/"/>
   </url>
-  <url>
+<url>
     <loc>https://electricfoodwaste.com/ar/resources/oem-odm-food-waste-dryer-buyers-guide/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
@@ -898,6 +977,7 @@
   </url>
 <url>
     <loc>https://electricfoodwaste.com/zh-cn/resources/how-food-waste-dryer-works/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/how-food-waste-dryer-works/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/how-food-waste-dryer-works/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/how-food-waste-dryer-works/"/>
@@ -912,6 +992,7 @@
   </url>
 <url>
     <loc>https://electricfoodwaste.com/zh-cn/resources/food-waste-dryer-vs-grinder/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/food-waste-dryer-vs-grinder/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/food-waste-dryer-vs-grinder/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/food-waste-dryer-vs-grinder/"/>
@@ -926,6 +1007,7 @@
   </url>
 <url>
     <loc>https://electricfoodwaste.com/zh-cn/resources/oem-odm-food-waste-dryer-buyers-guide/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
@@ -938,8 +1020,9 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
   </url>
-  <url>
+<url>
     <loc>https://electricfoodwaste.com/zh-tw/resources/how-food-waste-dryer-works/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/how-food-waste-dryer-works/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/how-food-waste-dryer-works/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/how-food-waste-dryer-works/"/>
@@ -952,8 +1035,9 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/how-food-waste-dryer-works/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/how-food-waste-dryer-works/"/>
   </url>
-  <url>
+<url>
     <loc>https://electricfoodwaste.com/zh-tw/resources/food-waste-dryer-vs-grinder/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/food-waste-dryer-vs-grinder/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/food-waste-dryer-vs-grinder/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/food-waste-dryer-vs-grinder/"/>
@@ -966,8 +1050,9 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/food-waste-dryer-vs-grinder/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/food-waste-dryer-vs-grinder/"/>
   </url>
-  <url>
+<url>
     <loc>https://electricfoodwaste.com/zh-tw/resources/oem-odm-food-waste-dryer-buyers-guide/</loc>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/oem-odm-food-waste-dryer-buyers-guide/"/>
@@ -982,6 +1067,7 @@
   </url>
 <url>
   <loc>https://electricfoodwaste.com/en/products/white-top-opening/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/white-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/white-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/white-top-opening/"/>
@@ -996,6 +1082,7 @@
 </url>
 <url>
   <loc>https://electricfoodwaste.com/ja/products/white-top-opening/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/white-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/white-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/white-top-opening/"/>
@@ -1010,6 +1097,7 @@
 </url>
 <url>
   <loc>https://electricfoodwaste.com/ko/products/white-top-opening/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/white-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/white-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/white-top-opening/"/>
@@ -1024,6 +1112,7 @@
 </url>
 <url>
   <loc>https://electricfoodwaste.com/es/products/white-top-opening/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/white-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/white-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/white-top-opening/"/>
@@ -1038,6 +1127,7 @@
 </url>
 <url>
   <loc>https://electricfoodwaste.com/pt/products/white-top-opening/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/white-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/white-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/white-top-opening/"/>
@@ -1052,6 +1142,7 @@
 </url>
 <url>
   <loc>https://electricfoodwaste.com/de/products/white-top-opening/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/white-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/white-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/white-top-opening/"/>
@@ -1066,6 +1157,7 @@
 </url>
 <url>
   <loc>https://electricfoodwaste.com/ru/products/white-top-opening/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/white-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/white-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/white-top-opening/"/>
@@ -1080,6 +1172,7 @@
 </url>
 <url>
   <loc>https://electricfoodwaste.com/ar/products/white-top-opening/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/white-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/white-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/white-top-opening/"/>
@@ -1094,6 +1187,7 @@
 </url>
 <url>
   <loc>https://electricfoodwaste.com/zh-cn/products/white-top-opening/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/white-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/white-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/white-top-opening/"/>
@@ -1108,6 +1202,7 @@
 </url>
 <url>
   <loc>https://electricfoodwaste.com/zh-tw/products/white-top-opening/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/white-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/white-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/white-top-opening/"/>
@@ -1122,6 +1217,7 @@
 </url>
 <url>
   <loc>https://electricfoodwaste.com/en/products/digital-display/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/digital-display/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/digital-display/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/digital-display/"/>
@@ -1136,6 +1232,7 @@
 </url>
 <url>
   <loc>https://electricfoodwaste.com/ja/products/digital-display/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/digital-display/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/digital-display/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/digital-display/"/>
@@ -1150,6 +1247,7 @@
 </url>
 <url>
   <loc>https://electricfoodwaste.com/ko/products/digital-display/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/digital-display/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/digital-display/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/digital-display/"/>
@@ -1164,6 +1262,7 @@
 </url>
 <url>
   <loc>https://electricfoodwaste.com/es/products/digital-display/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/digital-display/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/digital-display/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/digital-display/"/>
@@ -1178,6 +1277,7 @@
 </url>
 <url>
   <loc>https://electricfoodwaste.com/pt/products/digital-display/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/digital-display/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/digital-display/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/digital-display/"/>
@@ -1192,6 +1292,7 @@
 </url>
 <url>
   <loc>https://electricfoodwaste.com/de/products/digital-display/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/digital-display/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/digital-display/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/digital-display/"/>
@@ -1206,6 +1307,7 @@
 </url>
 <url>
   <loc>https://electricfoodwaste.com/ru/products/digital-display/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/digital-display/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/digital-display/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/digital-display/"/>
@@ -1220,6 +1322,7 @@
 </url>
 <url>
   <loc>https://electricfoodwaste.com/ar/products/digital-display/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/digital-display/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/digital-display/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/digital-display/"/>
@@ -1234,6 +1337,7 @@
 </url>
 <url>
   <loc>https://electricfoodwaste.com/zh-cn/products/digital-display/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/digital-display/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/digital-display/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/digital-display/"/>
@@ -1248,6 +1352,7 @@
 </url>
 <url>
   <loc>https://electricfoodwaste.com/zh-tw/products/digital-display/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/digital-display/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/digital-display/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/digital-display/"/>
@@ -1262,6 +1367,7 @@
 </url>
 <url>
   <loc>https://electricfoodwaste.com/en/products/white-front-control/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/white-front-control/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/white-front-control/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/white-front-control/"/>
@@ -1276,6 +1382,7 @@
 </url>
 <url>
   <loc>https://electricfoodwaste.com/ja/products/white-front-control/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/white-front-control/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/white-front-control/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/white-front-control/"/>
@@ -1290,6 +1397,7 @@
 </url>
 <url>
   <loc>https://electricfoodwaste.com/ko/products/white-front-control/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/white-front-control/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/white-front-control/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/white-front-control/"/>
@@ -1304,6 +1412,7 @@
 </url>
 <url>
   <loc>https://electricfoodwaste.com/es/products/white-front-control/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/white-front-control/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/white-front-control/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/white-front-control/"/>
@@ -1318,6 +1427,7 @@
 </url>
 <url>
   <loc>https://electricfoodwaste.com/pt/products/white-front-control/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/white-front-control/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/white-front-control/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/white-front-control/"/>
@@ -1332,6 +1442,7 @@
 </url>
 <url>
   <loc>https://electricfoodwaste.com/de/products/white-front-control/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/white-front-control/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/white-front-control/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/white-front-control/"/>
@@ -1346,6 +1457,7 @@
 </url>
 <url>
   <loc>https://electricfoodwaste.com/ru/products/white-front-control/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/white-front-control/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/white-front-control/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/white-front-control/"/>
@@ -1360,6 +1472,7 @@
 </url>
 <url>
   <loc>https://electricfoodwaste.com/ar/products/white-front-control/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/white-front-control/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/white-front-control/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/white-front-control/"/>
@@ -1374,6 +1487,7 @@
 </url>
 <url>
   <loc>https://electricfoodwaste.com/zh-cn/products/white-front-control/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/white-front-control/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/white-front-control/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/white-front-control/"/>
@@ -1388,6 +1502,7 @@
 </url>
 <url>
   <loc>https://electricfoodwaste.com/zh-tw/products/white-front-control/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/white-front-control/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/white-front-control/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/white-front-control/"/>
@@ -1400,10 +1515,9 @@
   <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/products/white-front-control/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/products/white-front-control/"/>
 </url>
-
-<!-- White square top-opening food waste dryer: localized product URL set -->
 <url>
   <loc>https://electricfoodwaste.com/ja/products/white-square-top-opening/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/white-square-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/white-square-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/white-square-top-opening/"/>
@@ -1418,6 +1532,7 @@
 </url>
 <url>
   <loc>https://electricfoodwaste.com/ko/products/white-square-top-opening/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/white-square-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/white-square-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/white-square-top-opening/"/>
@@ -1432,6 +1547,7 @@
 </url>
 <url>
   <loc>https://electricfoodwaste.com/es/products/white-square-top-opening/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/white-square-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/white-square-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/white-square-top-opening/"/>
@@ -1446,6 +1562,7 @@
 </url>
 <url>
   <loc>https://electricfoodwaste.com/pt/products/white-square-top-opening/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/white-square-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/white-square-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/white-square-top-opening/"/>
@@ -1460,6 +1577,7 @@
 </url>
 <url>
   <loc>https://electricfoodwaste.com/de/products/white-square-top-opening/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/white-square-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/white-square-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/white-square-top-opening/"/>
@@ -1474,6 +1592,7 @@
 </url>
 <url>
   <loc>https://electricfoodwaste.com/ru/products/white-square-top-opening/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/white-square-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/white-square-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/white-square-top-opening/"/>
@@ -1488,6 +1607,7 @@
 </url>
 <url>
   <loc>https://electricfoodwaste.com/ar/products/white-square-top-opening/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/white-square-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/white-square-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/white-square-top-opening/"/>
@@ -1502,6 +1622,7 @@
 </url>
 <url>
   <loc>https://electricfoodwaste.com/zh-cn/products/white-square-top-opening/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/white-square-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/white-square-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/white-square-top-opening/"/>
@@ -1516,6 +1637,7 @@
 </url>
 <url>
   <loc>https://electricfoodwaste.com/zh-tw/products/white-square-top-opening/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/white-square-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/white-square-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/white-square-top-opening/"/>
@@ -1530,6 +1652,7 @@
 </url>
 <url>
   <loc>https://electricfoodwaste.com/en/products/white-square-top-opening/</loc>
+    <lastmod>2026-12-07</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/products/white-square-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/products/white-square-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/products/white-square-top-opening/"/>
@@ -1542,14 +1665,24 @@
   <xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/products/white-square-top-opening/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/products/white-square-top-opening/"/>
 </url>
-<url><loc>https://electricfoodwaste.com/en/resources/</loc><xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/"/><xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/"/><xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/"/><xhtml:link rel="alternate" hreflang="es" href="https://electricfoodwaste.com/es/resources/"/><xhtml:link rel="alternate" hreflang="pt" href="https://electricfoodwaste.com/pt/resources/"/><xhtml:link rel="alternate" hreflang="de" href="https://electricfoodwaste.com/de/resources/"/><xhtml:link rel="alternate" hreflang="ru" href="https://electricfoodwaste.com/ru/resources/"/><xhtml:link rel="alternate" hreflang="ar" href="https://electricfoodwaste.com/ar/resources/"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/resources/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/"/></url>
-<url><loc>https://electricfoodwaste.com/ja/resources/</loc><xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/"/><xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/"/><xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/"/><xhtml:link rel="alternate" hreflang="es" href="https://electricfoodwaste.com/es/resources/"/><xhtml:link rel="alternate" hreflang="pt" href="https://electricfoodwaste.com/pt/resources/"/><xhtml:link rel="alternate" hreflang="de" href="https://electricfoodwaste.com/de/resources/"/><xhtml:link rel="alternate" hreflang="ru" href="https://electricfoodwaste.com/ru/resources/"/><xhtml:link rel="alternate" hreflang="ar" href="https://electricfoodwaste.com/ar/resources/"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/resources/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/"/></url>
-<url><loc>https://electricfoodwaste.com/ko/resources/</loc><xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/"/><xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/"/><xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/"/><xhtml:link rel="alternate" hreflang="es" href="https://electricfoodwaste.com/es/resources/"/><xhtml:link rel="alternate" hreflang="pt" href="https://electricfoodwaste.com/pt/resources/"/><xhtml:link rel="alternate" hreflang="de" href="https://electricfoodwaste.com/de/resources/"/><xhtml:link rel="alternate" hreflang="ru" href="https://electricfoodwaste.com/ru/resources/"/><xhtml:link rel="alternate" hreflang="ar" href="https://electricfoodwaste.com/ar/resources/"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/resources/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/"/></url>
-<url><loc>https://electricfoodwaste.com/es/resources/</loc><xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/"/><xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/"/><xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/"/><xhtml:link rel="alternate" hreflang="es" href="https://electricfoodwaste.com/es/resources/"/><xhtml:link rel="alternate" hreflang="pt" href="https://electricfoodwaste.com/pt/resources/"/><xhtml:link rel="alternate" hreflang="de" href="https://electricfoodwaste.com/de/resources/"/><xhtml:link rel="alternate" hreflang="ru" href="https://electricfoodwaste.com/ru/resources/"/><xhtml:link rel="alternate" hreflang="ar" href="https://electricfoodwaste.com/ar/resources/"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/resources/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/"/></url>
-<url><loc>https://electricfoodwaste.com/pt/resources/</loc><xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/"/><xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/"/><xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/"/><xhtml:link rel="alternate" hreflang="es" href="https://electricfoodwaste.com/es/resources/"/><xhtml:link rel="alternate" hreflang="pt" href="https://electricfoodwaste.com/pt/resources/"/><xhtml:link rel="alternate" hreflang="de" href="https://electricfoodwaste.com/de/resources/"/><xhtml:link rel="alternate" hreflang="ru" href="https://electricfoodwaste.com/ru/resources/"/><xhtml:link rel="alternate" hreflang="ar" href="https://electricfoodwaste.com/ar/resources/"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/resources/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/"/></url>
-<url><loc>https://electricfoodwaste.com/de/resources/</loc><xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/"/><xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/"/><xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/"/><xhtml:link rel="alternate" hreflang="es" href="https://electricfoodwaste.com/es/resources/"/><xhtml:link rel="alternate" hreflang="pt" href="https://electricfoodwaste.com/pt/resources/"/><xhtml:link rel="alternate" hreflang="de" href="https://electricfoodwaste.com/de/resources/"/><xhtml:link rel="alternate" hreflang="ru" href="https://electricfoodwaste.com/ru/resources/"/><xhtml:link rel="alternate" hreflang="ar" href="https://electricfoodwaste.com/ar/resources/"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/resources/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/"/></url>
-<url><loc>https://electricfoodwaste.com/ru/resources/</loc><xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/"/><xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/"/><xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/"/><xhtml:link rel="alternate" hreflang="es" href="https://electricfoodwaste.com/es/resources/"/><xhtml:link rel="alternate" hreflang="pt" href="https://electricfoodwaste.com/pt/resources/"/><xhtml:link rel="alternate" hreflang="de" href="https://electricfoodwaste.com/de/resources/"/><xhtml:link rel="alternate" hreflang="ru" href="https://electricfoodwaste.com/ru/resources/"/><xhtml:link rel="alternate" hreflang="ar" href="https://electricfoodwaste.com/ar/resources/"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/resources/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/"/></url>
-<url><loc>https://electricfoodwaste.com/ar/resources/</loc><xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/"/><xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/"/><xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/"/><xhtml:link rel="alternate" hreflang="es" href="https://electricfoodwaste.com/es/resources/"/><xhtml:link rel="alternate" hreflang="pt" href="https://electricfoodwaste.com/pt/resources/"/><xhtml:link rel="alternate" hreflang="de" href="https://electricfoodwaste.com/de/resources/"/><xhtml:link rel="alternate" hreflang="ru" href="https://electricfoodwaste.com/ru/resources/"/><xhtml:link rel="alternate" hreflang="ar" href="https://electricfoodwaste.com/ar/resources/"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/resources/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/"/></url>
-<url><loc>https://electricfoodwaste.com/zh-cn/resources/</loc><xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/"/><xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/"/><xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/"/><xhtml:link rel="alternate" hreflang="es" href="https://electricfoodwaste.com/es/resources/"/><xhtml:link rel="alternate" hreflang="pt" href="https://electricfoodwaste.com/pt/resources/"/><xhtml:link rel="alternate" hreflang="de" href="https://electricfoodwaste.com/de/resources/"/><xhtml:link rel="alternate" hreflang="ru" href="https://electricfoodwaste.com/ru/resources/"/><xhtml:link rel="alternate" hreflang="ar" href="https://electricfoodwaste.com/ar/resources/"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/resources/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/"/></url>
-<url><loc>https://electricfoodwaste.com/zh-tw/resources/</loc><xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/"/><xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/"/><xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/"/><xhtml:link rel="alternate" hreflang="es" href="https://electricfoodwaste.com/es/resources/"/><xhtml:link rel="alternate" hreflang="pt" href="https://electricfoodwaste.com/pt/resources/"/><xhtml:link rel="alternate" hreflang="de" href="https://electricfoodwaste.com/de/resources/"/><xhtml:link rel="alternate" hreflang="ru" href="https://electricfoodwaste.com/ru/resources/"/><xhtml:link rel="alternate" hreflang="ar" href="https://electricfoodwaste.com/ar/resources/"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/resources/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/"/></url>
+<url><loc>https://electricfoodwaste.com/en/resources/</loc>
+    <lastmod>2026-12-07</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/"/><xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/"/><xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/"/><xhtml:link rel="alternate" hreflang="es" href="https://electricfoodwaste.com/es/resources/"/><xhtml:link rel="alternate" hreflang="pt" href="https://electricfoodwaste.com/pt/resources/"/><xhtml:link rel="alternate" hreflang="de" href="https://electricfoodwaste.com/de/resources/"/><xhtml:link rel="alternate" hreflang="ru" href="https://electricfoodwaste.com/ru/resources/"/><xhtml:link rel="alternate" hreflang="ar" href="https://electricfoodwaste.com/ar/resources/"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/resources/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/"/></url>
+<url><loc>https://electricfoodwaste.com/ja/resources/</loc>
+    <lastmod>2026-12-07</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/"/><xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/"/><xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/"/><xhtml:link rel="alternate" hreflang="es" href="https://electricfoodwaste.com/es/resources/"/><xhtml:link rel="alternate" hreflang="pt" href="https://electricfoodwaste.com/pt/resources/"/><xhtml:link rel="alternate" hreflang="de" href="https://electricfoodwaste.com/de/resources/"/><xhtml:link rel="alternate" hreflang="ru" href="https://electricfoodwaste.com/ru/resources/"/><xhtml:link rel="alternate" hreflang="ar" href="https://electricfoodwaste.com/ar/resources/"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/resources/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/"/></url>
+<url><loc>https://electricfoodwaste.com/ko/resources/</loc>
+    <lastmod>2026-12-07</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/"/><xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/"/><xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/"/><xhtml:link rel="alternate" hreflang="es" href="https://electricfoodwaste.com/es/resources/"/><xhtml:link rel="alternate" hreflang="pt" href="https://electricfoodwaste.com/pt/resources/"/><xhtml:link rel="alternate" hreflang="de" href="https://electricfoodwaste.com/de/resources/"/><xhtml:link rel="alternate" hreflang="ru" href="https://electricfoodwaste.com/ru/resources/"/><xhtml:link rel="alternate" hreflang="ar" href="https://electricfoodwaste.com/ar/resources/"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/resources/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/"/></url>
+<url><loc>https://electricfoodwaste.com/es/resources/</loc>
+    <lastmod>2026-12-07</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/"/><xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/"/><xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/"/><xhtml:link rel="alternate" hreflang="es" href="https://electricfoodwaste.com/es/resources/"/><xhtml:link rel="alternate" hreflang="pt" href="https://electricfoodwaste.com/pt/resources/"/><xhtml:link rel="alternate" hreflang="de" href="https://electricfoodwaste.com/de/resources/"/><xhtml:link rel="alternate" hreflang="ru" href="https://electricfoodwaste.com/ru/resources/"/><xhtml:link rel="alternate" hreflang="ar" href="https://electricfoodwaste.com/ar/resources/"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/resources/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/"/></url>
+<url><loc>https://electricfoodwaste.com/pt/resources/</loc>
+    <lastmod>2026-12-07</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/"/><xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/"/><xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/"/><xhtml:link rel="alternate" hreflang="es" href="https://electricfoodwaste.com/es/resources/"/><xhtml:link rel="alternate" hreflang="pt" href="https://electricfoodwaste.com/pt/resources/"/><xhtml:link rel="alternate" hreflang="de" href="https://electricfoodwaste.com/de/resources/"/><xhtml:link rel="alternate" hreflang="ru" href="https://electricfoodwaste.com/ru/resources/"/><xhtml:link rel="alternate" hreflang="ar" href="https://electricfoodwaste.com/ar/resources/"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/resources/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/"/></url>
+<url><loc>https://electricfoodwaste.com/de/resources/</loc>
+    <lastmod>2026-12-07</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/"/><xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/"/><xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/"/><xhtml:link rel="alternate" hreflang="es" href="https://electricfoodwaste.com/es/resources/"/><xhtml:link rel="alternate" hreflang="pt" href="https://electricfoodwaste.com/pt/resources/"/><xhtml:link rel="alternate" hreflang="de" href="https://electricfoodwaste.com/de/resources/"/><xhtml:link rel="alternate" hreflang="ru" href="https://electricfoodwaste.com/ru/resources/"/><xhtml:link rel="alternate" hreflang="ar" href="https://electricfoodwaste.com/ar/resources/"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/resources/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/"/></url>
+<url><loc>https://electricfoodwaste.com/ru/resources/</loc>
+    <lastmod>2026-12-07</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/"/><xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/"/><xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/"/><xhtml:link rel="alternate" hreflang="es" href="https://electricfoodwaste.com/es/resources/"/><xhtml:link rel="alternate" hreflang="pt" href="https://electricfoodwaste.com/pt/resources/"/><xhtml:link rel="alternate" hreflang="de" href="https://electricfoodwaste.com/de/resources/"/><xhtml:link rel="alternate" hreflang="ru" href="https://electricfoodwaste.com/ru/resources/"/><xhtml:link rel="alternate" hreflang="ar" href="https://electricfoodwaste.com/ar/resources/"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/resources/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/"/></url>
+<url><loc>https://electricfoodwaste.com/ar/resources/</loc>
+    <lastmod>2026-12-07</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/"/><xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/"/><xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/"/><xhtml:link rel="alternate" hreflang="es" href="https://electricfoodwaste.com/es/resources/"/><xhtml:link rel="alternate" hreflang="pt" href="https://electricfoodwaste.com/pt/resources/"/><xhtml:link rel="alternate" hreflang="de" href="https://electricfoodwaste.com/de/resources/"/><xhtml:link rel="alternate" hreflang="ru" href="https://electricfoodwaste.com/ru/resources/"/><xhtml:link rel="alternate" hreflang="ar" href="https://electricfoodwaste.com/ar/resources/"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/resources/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/"/></url>
+<url><loc>https://electricfoodwaste.com/zh-cn/resources/</loc>
+    <lastmod>2026-12-07</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/"/><xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/"/><xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/"/><xhtml:link rel="alternate" hreflang="es" href="https://electricfoodwaste.com/es/resources/"/><xhtml:link rel="alternate" hreflang="pt" href="https://electricfoodwaste.com/pt/resources/"/><xhtml:link rel="alternate" hreflang="de" href="https://electricfoodwaste.com/de/resources/"/><xhtml:link rel="alternate" hreflang="ru" href="https://electricfoodwaste.com/ru/resources/"/><xhtml:link rel="alternate" hreflang="ar" href="https://electricfoodwaste.com/ar/resources/"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/resources/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/"/></url>
+<url><loc>https://electricfoodwaste.com/zh-tw/resources/</loc>
+    <lastmod>2026-12-07</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://electricfoodwaste.com/en/resources/"/><xhtml:link rel="alternate" hreflang="ja" href="https://electricfoodwaste.com/ja/resources/"/><xhtml:link rel="alternate" hreflang="ko" href="https://electricfoodwaste.com/ko/resources/"/><xhtml:link rel="alternate" hreflang="es" href="https://electricfoodwaste.com/es/resources/"/><xhtml:link rel="alternate" hreflang="pt" href="https://electricfoodwaste.com/pt/resources/"/><xhtml:link rel="alternate" hreflang="de" href="https://electricfoodwaste.com/de/resources/"/><xhtml:link rel="alternate" hreflang="ru" href="https://electricfoodwaste.com/ru/resources/"/><xhtml:link rel="alternate" hreflang="ar" href="https://electricfoodwaste.com/ar/resources/"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://electricfoodwaste.com/zh-cn/resources/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://electricfoodwaste.com/zh-tw/resources/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://electricfoodwaste.com/en/resources/"/></url>
 </urlset>
