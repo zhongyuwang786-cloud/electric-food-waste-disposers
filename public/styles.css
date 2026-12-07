@@ -683,3 +683,10 @@
   .footer-youtube-link svg{width:27px;height:27px;flex-basis:27px}
 }
 @media(prefers-reduced-motion:reduce){.footer-youtube-link{transition:none}}
+
+/* Homepage manufacturing metrics */
+.trust-strip.manufacturing-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:center;gap:24px}
+.manufacturing-metrics>div{display:flex;flex-direction:column;gap:5px;min-width:0}
+.manufacturing-metrics strong{font-size:clamp(1.05rem,2vw,1.45rem);line-height:1.2;letter-spacing:-.02em;color:#193b33}
+.manufacturing-metrics span{font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#758078}
+@media(max-width:760px){.trust-strip.manufacturing-metrics{grid-template-columns:1fr;gap:14px}.manufacturing-metrics>div{gap:2px}}
