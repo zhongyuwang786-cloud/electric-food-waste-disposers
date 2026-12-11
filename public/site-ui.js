@@ -30,7 +30,8 @@
     nav.querySelectorAll('a[href*="#contact"]').forEach(function(a){a.remove();});
     navItems.forEach(function(item){
       var link=nav.querySelector('a[href="'+item.href+'"]');
-      if(!link){link=document.createElement("a");link.href=item.href;link.textContent=item.label;}
+      if(!link){link=document.createElement("a");link.href=item.href;}
+      link.textContent=item.label;
       nav.appendChild(link);
     });
     navItems.forEach(function(item){
