@@ -18,8 +18,24 @@
   var old=document.querySelector(".mobile-menu-toggle");
   if(old)old.remove();
   var nav=header&&header.querySelector(".desktop-nav");
-  var resourcesLink=nav&&nav.querySelector('a[data-i18n="navResources"],a[href="#resources"]');
-  if(resourcesLink)resourcesLink.href="/"+locale+"/resources/";
+  if(header&&nav){
+    var navItems=[
+      {label:t.products,href:"/"+locale+"/products/"},
+      {label:t.oem,href:"/"+locale+"/oem-odm/"},
+      {label:t.factory,href:"/"+locale+"/factory/"},
+      {label:t.resources,href:"/"+locale+"/resources/"}
+    ];
+    nav.querySelectorAll('a[href*="#contact"]').forEach(function(a){a.remove();});
+    navItems.forEach(function(item){
+      var link=nav.querySelector('a[href="'+item.href+'"]');
+      if(!link){link=document.createElement("a");link.href=item.href;link.textContent=item.label;}
+      nav.appendChild(link);
+    });
+    navItems.forEach(function(item){
+      var link=nav.querySelector('a[href="'+item.href+'"]');
+      if(link)nav.appendChild(link);
+    });
+  }
   if(header&&nav){
     var toggle=document.createElement("button");
     toggle.type="button";toggle.className="mobile-menu-toggle";
