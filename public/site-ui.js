@@ -25,6 +25,8 @@
       {label:t.factory,href:"/"+locale+"/factory/"},
       {label:t.resources,href:"/"+locale+"/resources/"}
     ];
+    var resourcesAnchor=nav.querySelector('a[href="#resources"],a[data-i18n="navResources"]');
+    if(resourcesAnchor)resourcesAnchor.href="/"+locale+"/resources/";
     nav.querySelectorAll('a[href*="#contact"]').forEach(function(a){a.remove();});
     navItems.forEach(function(item){
       var link=nav.querySelector('a[href="'+item.href+'"]');
