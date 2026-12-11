@@ -3195,3 +3195,31 @@
 - 验证方式与结果：已核对原始 HTML 中的 meta description、Open Graph 与结构化数据字段并进行同值同步；提交后需由新一轮静态审计确认线上抓取结果。
 - 部署状态：GitHub 已提交；Cloudflare Pages 部署与线上验证待用户确认。
 - 备注：本条仅处理审计发现中可直接从静态 HTML 管理的 2 条产品页描述和 1 篇静态 OEM/ODM 指南；其余 6 条文章描述及 3 条文章标题由 D1 blog_posts 数据驱动，未在本次静态文件修改中触碰。
+
+
+## SEO-0243 — 2026-12-11 — Align English food waste dryer guide title with H1
+
+- Date: 2026-12-11
+- Page/language: https://electricfoodwaste.com/en/resources/how-food-waste-dryer-works/ (English)
+- Change type: HTML title alignment
+- Before: `How a Food Waste Dryer Works | Heating & Drying`
+- After: `How Does a Food Waste Dryer Work? A Buyer’s Guide`
+- Reason: Match the document-approved title wording to the visible H1 and strengthen consistency between search result title and page heading.
+- File: `public/en/resources/how-food-waste-dryer-works/index.html`
+- Pre-change backup: `SEO-BACKUPS/2026-12-11/pre-guide-title-meta-alignment/how-food-waste-dryer-works-index.html.before`
+- Validation: Source check after commit confirms the HTML title, Open Graph title and Article JSON-LD headline use the approved H1 wording.
+- Deployment: GitHub commit `0c2dcf4`; Cloudflare production deployment pending confirmation.
+
+## SEO-0244 — 2026-12-11 — Replace English food waste dryer guide meta description with approved document copy
+
+- Date: 2026-12-11
+- Page/language: https://electricfoodwaste.com/en/resources/how-food-waste-dryer-works/ (English)
+- Change type: Meta description alignment
+- Before: `Learn how an electric kitchen food waste dryer uses heating and drying to reduce food waste volume and weight, and what buyers should confirm before ordering.`
+- After: `How an electric countertop food waste dryer dries and grinds kitchen scraps to cut volume and weight, and what importers should check before ordering.`
+- Reason: Use the exact approved document wording, explicitly representing both drying and grinding.
+- File: `public/en/resources/how-food-waste-dryer-works/index.html`
+- Synchronized fields: Meta Description, Open Graph Description and Article JSON-LD description.
+- Pre-change backup: `SEO-BACKUPS/2026-12-11/pre-guide-title-meta-alignment/how-food-waste-dryer-works-index.html.before`
+- Validation: Source check after commit confirms all three description fields match the approved text.
+- Deployment: GitHub commit `0c2dcf4`; Cloudflare production deployment pending confirmation.
