@@ -1,3 +1,13 @@
+## TECH-0257 — Exclude the corrected English guide from Pages Functions (2026-12-12)
+
+- Finding: The live canonical URL continued to return the stale D1/CMS article even though the corrected static HTML already existed at `public/en/resources/how-food-waste-dryer-works/index.html`. Previous fixes changed Function handlers, but did not stop the request from entering Pages Functions.
+- Root cause: The Pages project had no explicit `public/_routes.json`. Cloudflare Pages Functions therefore continued to handle the article request before static asset serving. The CMS middleware/dynamic route could keep supplying the old D1 content.
+- Change: Added `public/_routes.json` with the existing all-path Function scope preserved and only the exact English article URL (with and without trailing slash) excluded. Cloudflare Pages will now serve the already-correct static HTML file directly for this URL, bypassing the CMS route and middleware. Other routes retain Function handling.
+- Scope: Only `/en/resources/how-food-waste-dryer-works/`; no D1 records, other language routes, or unrelated pages changed.
+- Validation: Confirmed the canonical static HTML already contains all 10 model rows, including SHL-23C Black, and SHL-25A rated power as `Not specified`. Production HTTP verification is pending the new Pages deployment. Do not mark complete or submit IndexNow until the live HTML passes these checks.
+
+---
+
 ## SEO-0255 — Add a static internal link to the importer model-selection guide
 
 - Date: 2026-12-12
