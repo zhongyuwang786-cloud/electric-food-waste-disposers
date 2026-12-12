@@ -3384,3 +3384,12 @@
 - Change: For the exact slug `how-food-waste-dryer-works`, explicitly return `context.env.ASSETS.fetch(context.request)` so Pages serves the matching static asset rather than continuing through the previous dynamic route. All other resource slugs retain their existing CMS behavior.
 - Backup: Previous route function saved at `SEO-BACKUPS/2026-12-12/pre-explicit-static-asset-fallback/functions/lang/resources/slug.js`; previous changelog saved at `SEO-BACKUPS/2026-12-12/pre-tech-0251-explicit-static-fallback/SEO_CHANGELOG.md.before`.
 - Validation: GitHub source updated and backup committed. Production deployment and live HTML verification are pending. Do not mark complete or resubmit IndexNow until the public page displays all ten verified rows and `Not specified` for SHL-25A.
+
+
+## TECH-0252 — Isolate the static article asset from the CMS route path
+
+- Date: 2026-12-12
+- Finding: Production confirmed deployment of `d34dfd2383b4df256218f9f582432a4a1451ebb0`, but live HTML still returned the old D1/CMS table (nine rows, SHL-25A placeholder, and no SHL-23C Black). The prior same-path `ASSETS.fetch(request)` fallback did not change the public response.
+- Change: Added a dedicated static copy at `public/__static/how-food-waste-dryer-works/index.html`; the exact article route now fetches that isolated asset path and returns it at the canonical public article URL. No other resource route is changed. The article itself retains its canonical URL and existing verified ten-model table.
+- Backup: Current route function backed up at `SEO-BACKUPS/2026-12-12/pre-tech-0252-dedicated-static-asset/functions/lang/resources/slug.js`.
+- Validation: Source commits created; production deployment and live HTML verification are pending. Do not submit IndexNow or mark this task complete until the public page shows all ten model rows, SHL-23C Black, and SHL-25A rated power as `Not specified`.
