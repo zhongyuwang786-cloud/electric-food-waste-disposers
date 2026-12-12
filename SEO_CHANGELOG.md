@@ -3393,3 +3393,12 @@
 - Change: Added a dedicated static copy at `public/__static/how-food-waste-dryer-works/index.html`; the exact article route now fetches that isolated asset path and returns it at the canonical public article URL. No other resource route is changed. The article itself retains its canonical URL and existing verified ten-model table.
 - Backup: Current route function backed up at `SEO-BACKUPS/2026-12-12/pre-tech-0252-dedicated-static-asset/functions/lang/resources/slug.js`.
 - Validation: Source commits created; production deployment and live HTML verification are pending. Do not submit IndexNow or mark this task complete until the public page shows all ten model rows, SHL-23C Black, and SHL-25A rated power as `Not specified`.
+
+
+## TECH-0253 — Fetch the explicit static article file and prevent stale fallback
+
+- Date: 2026-12-12
+- Finding: Production confirmed deployment of commit e2b0a1584181e85a72baa235ffa75c7923995dac (Functions compiled; public assets published), but the canonical article still served the old D1/CMS table. The TECH-0252 route fetched a directory-style URL and passed the original Request as RequestInit, leaving ambiguity about the exact asset key and cache behavior.
+- Change: For only the exact `how-food-waste-dryer-works` slug, fetch the explicit `/__static/how-food-waste-dryer-works/index.html?rev=tech-0253` asset using a fresh GET Request. Return that asset with `Cache-Control: no-store`. If the asset is missing, return an explicit 503 instead of silently continuing into the stale CMS handler. All other resource slugs retain existing behavior.
+- Backup: Previous route and changelog saved at `SEO-BACKUPS/2026-12-12/pre-tech-0253-explicit-file-fetch/functions/lang/resources/slug.js` and `SEO-BACKUPS/2026-12-12/pre-tech-0253-explicit-file-fetch/SEO_CHANGELOG.md.before`.
+- Validation: Awaiting Cloudflare Production deployment and live verification of the ten-row table, SHL-23C Black, and SHL-25A `Not specified`. Do not submit IndexNow until live HTML passes.
