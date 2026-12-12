@@ -8,8 +8,8 @@
 - Target search intent: Multilingual organic discovery for localized product, manufacturer, OEM/ODM and buyer-guide pages.
 - Reason: The blanket response header overrides page-level index directives and conflicts with the site's ten-language independent-URL and hreflang strategy. GSC already records impressions for localized pages, so preserve their ability to be indexed.
 - Files: `public/_headers`; exact original backed up at `SEO-BACKUPS/2026-12-12/pre-restore-multilingual-indexing/_headers`.
-- Validation: Source diff confirms only the nine locale-wide noindex blocks were removed; security/cache headers were retained. Pending Cloudflare Pages deployment and live HTTP response verification.
-- Deployment: PR branch only; not merged or deployed.
+- Validation: Source diff confirms only the nine locale-wide noindex blocks were removed; security/cache headers were retained. PR #52 merged to main as commit `654cada8c123f484837af6113520e22d4561a7e7`. Live Cloudflare HTTP response verification is still pending.
+- Deployment: Merged to main. Cloudflare Pages production deployment status has not yet been confirmed.
 - Note: This removes a blanket block, not an instruction to index every URL. Google/Bing still decide indexing based on page quality, canonicals, links and crawl signals.
 
 ---
