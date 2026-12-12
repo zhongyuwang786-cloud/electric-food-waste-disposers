@@ -7,7 +7,7 @@
 - Scope: Structured data only. No product claims, article body, page title, canonical, images or navigation changed.
 - Backup: Original HTML saved at `SEO-BACKUPS/2026-12-12/pre-faq-schema-alignment/en/resources/how-food-waste-dryer-works/index.html`; original changelog saved in the same backup folder.
 - Validation: JSON parses successfully and answers correspond to visible on-page FAQ text. Pending deployment and Google Rich Results / live structured-data recheck.
-- Deployment: Prepared on branch `geo/align-food-waste-dryer-faq-schema-2026-12-12`; pending review/merge.
+- Deployment: PR #54 squash-merged into main as commit `11be30b21756c965b7d839cd2fca1bd4da15c8bc`. Cloudflare Pages deployment and live structured-data validation remain pending.
 
 ---
 
