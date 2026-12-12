@@ -1,3 +1,16 @@
+## SEO-0247 — Declare dynamic product and resource sitemaps
+
+- Date: 2026-12-12
+- Scope: `public/robots.txt`
+- Finding: The repository contains Cloudflare Pages sitemap handlers for published product pages (`/sitemap-products.xml`) and published resource articles (`/sitemap-resources.xml`), but robots.txt declared only the static `/sitemap.xml`.
+- Change: Added the two dynamic sitemap URLs to robots.txt while retaining the existing main sitemap declaration and all crawl permissions.
+- Purpose: Make the product and published-resource sitemap endpoints discoverable to search engines through the standard robots.txt sitemap declarations.
+- Validation: Confirmed the corresponding Cloudflare Pages Functions source files exist and generate localized product/resource URL sets with hreflang alternates. Live endpoint response was not independently verified in this step; verify HTTP 200 and XML validity after deployment before submitting these sitemap URLs in Search Console/Bing.
+- Backup: Original robots.txt and changelog saved under `SEO-BACKUPS/2026-12-12/pre-dynamic-sitemap-robots/`.
+- Deployment: Prepared on branch `seo/declare-dynamic-sitemaps-robots-2026-12-12`; pending review/merge and Cloudflare Pages deployment.
+
+---
+
 ## GEO-0246 — Answer drying-type food waste processor search intent
 
 - Date: 2026-12-12
