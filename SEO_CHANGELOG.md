@@ -1,3 +1,16 @@
+## GEO-0242 — Align FAQ structured data with visible article content
+
+- Date: 2026-12-12
+- Page: `/en/resources/how-food-waste-dryer-works/`
+- Finding: The visible FAQ section stated that the dryers combine heating, drying and grinding, but the FAQPage JSON-LD said not to assume a grinding function and described a different answer. The structured data therefore contradicted the article content.
+- Change: Replaced the FAQPage JSON-LD questions and answers so they match the visible FAQ section, including the process, model-dependent reduction results, 2.8–5.5 L inner-container range and buyer confirmation checklist.
+- Scope: Structured data only. No product claims, article body, page title, canonical, images or navigation changed.
+- Backup: Original HTML saved at `SEO-BACKUPS/2026-12-12/pre-faq-schema-alignment/en/resources/how-food-waste-dryer-works/index.html`; original changelog saved in the same backup folder.
+- Validation: JSON parses successfully and answers correspond to visible on-page FAQ text. Pending deployment and Google Rich Results / live structured-data recheck.
+- Deployment: Prepared on branch `geo/align-food-waste-dryer-faq-schema-2026-12-12`; pending review/merge.
+
+---
+
 ## SEO-0241 — Optimize 13 page titles and meta descriptions
 
 - Date: 2026-12-12
