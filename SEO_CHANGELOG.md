@@ -3425,3 +3425,11 @@
 - Change: For only the exact `how-food-waste-dryer-works` slug, fetch the explicit `/__static/how-food-waste-dryer-works/index.html?rev=tech-0253` asset using a fresh GET Request. Return that asset with `Cache-Control: no-store`. If the asset is missing, return an explicit 503 instead of silently continuing into the stale CMS handler. All other resource slugs retain existing behavior.
 - Backup: Previous route and changelog saved at `SEO-BACKUPS/2026-12-12/pre-tech-0253-explicit-file-fetch/functions/lang/resources/slug.js` and `SEO-BACKUPS/2026-12-12/pre-tech-0253-explicit-file-fetch/SEO_CHANGELOG.md.before`.
 - Validation: Awaiting Cloudflare Production deployment and live verification of the ten-row table, SHL-23C Black, and SHL-25A `Not specified`. Do not submit IndexNow until live HTML passes.
+
+
+## TECH-0254 — Add a dedicated exact route for the how-it-works article
+
+- Date: 2026-12-12
+- Finding: Live production fetch after the reported deployment still returned the stale D1/CMS article: nine model rows, no SHL-23C Black row, and SHL-25A rated power shown as an unverified placeholder. The isolated static asset in GitHub is correct and contains ten rows, including SHL-23C White and Black, with SHL-25A rated power marked `Not specified`. The generic `functions/[lang]/resources/[slug].js` handler continued to win in production despite its exact-slug bypass.
+- Change: Added the more-specific Pages Function `functions/en/resources/how-food-waste-dryer-works.js`. It bypasses D1 and serves only the isolated static asset at `/__static/how-food-waste-dryer-works/index.html?rev=tech-0254`; all other resource URLs and language routes remain unchanged.
+- Validation: GitHub source confirms the exact route exists and the static asset contains ten model rows, SHL-23C Black, and no unverified placeholder. Production must be redeployed and rechecked before this is marked complete. Do not submit IndexNow until the live canonical HTML passes all three checks.
