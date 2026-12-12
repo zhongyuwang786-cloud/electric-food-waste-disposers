@@ -1,3 +1,16 @@
+## GEO-0246 — Answer drying-type food waste processor search intent
+
+- Date: 2026-12-12
+- Page: `/en/resources/how-food-waste-dryer-works/`
+- Evidence: Google Search Console (Nov 12–Dec 9, 2026) recorded 9 impressions for the query `food waste processor drying type` on this page, with an average position of 10.6. The broader query total was 10 impressions. The related query `how does a food waste dryer work` recorded 33 impressions on the same page at an average position of 16.8.
+- Change: Added a concise definition of a drying-type food waste processor to the existing process explanation, distinguishing heat-based moisture removal from sink-drain disposal and clarifying that this product range also mechanically grinds scraps during drying. Added the same question and answer to the visible FAQ and FAQPage JSON-LD.
+- Validation: Confirmed JSON-LD parses; the new FAQ question and exact answer appear in visible page HTML; the explanatory passage follows the existing section introduction. No product specs, performance percentages, certifications or unsupported application claims added.
+- Backup: Original HTML and changelog saved under `SEO-BACKUPS/2026-12-12/pre-drying-type-intent/`.
+- Deployment: Prepared on branch `geo/target-drying-type-search-intent-2026-12-12`; pending review/merge and Cloudflare Pages deployment.
+- Measurement: Recheck Search Console after indexing and sufficient data accumulation; no ranking improvement is claimed yet.
+
+---
+
 ## SEO-0245 — Fix localized product meta description lengths
 
 - Date: 2026-12-12
