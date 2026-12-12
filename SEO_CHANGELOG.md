@@ -6,7 +6,7 @@
 - Change: Added a concise definition of a drying-type food waste processor to the existing process explanation, distinguishing heat-based moisture removal from sink-drain disposal and clarifying that this product range also mechanically grinds scraps during drying. Added the same question and answer to the visible FAQ and FAQPage JSON-LD.
 - Validation: Confirmed JSON-LD parses; the new FAQ question and exact answer appear in visible page HTML; the explanatory passage follows the existing section introduction. No product specs, performance percentages, certifications or unsupported application claims added.
 - Backup: Original HTML and changelog saved under `SEO-BACKUPS/2026-12-12/pre-drying-type-intent/`.
-- Deployment: Prepared on branch `geo/target-drying-type-search-intent-2026-12-12`; pending review/merge and Cloudflare Pages deployment.
+- Deployment: PR #58 squash-merged into main as commit `db2a1a4b5f9b5b007c48432e8e83babfb07b9084`. Cloudflare Pages deployment and post-indexing measurement remain pending.
 - Measurement: Recheck Search Console after indexing and sufficient data accumulation; no ranking improvement is claimed yet.
 
 ---
@@ -19,7 +19,7 @@
 - Change: Rewrote only the affected meta descriptions in the corresponding page languages. Retained the confirmed model capacities and rated power: SHL-23A / SHL-23C 3.8 L / 4.8 L, 500 W; SHL-24B 4 L / 4.8 L, 550 W. Added concise OEM/ODM and buyer relevance without adding unsupported product claims.
 - Validation: Source checks show all ten descriptions are between 78 and 139 characters. No title, body content, product image, specifications, canonical, hreflang, schema or navigation changes.
 - Backups: Original ten page HTML files and original changelog saved under `SEO-BACKUPS/2026-12-12/pre-localized-product-meta/`.
-- Deployment: Prepared on branch `seo/localized-product-meta-cleanup-2026-12-12`; pending review/merge and Cloudflare Pages deployment.
+- Deployment: PR #57 squash-merged into main as commit `53f96ce9817179141e3e2a3bfe880a01d55233ed`. Cloudflare Pages deployment and live recrawl remain pending.
 - Follow-up: Re-run crawl after deployment. Search engines may rewrite snippets and do not guarantee the exact supplied description will appear.
 
 ---
