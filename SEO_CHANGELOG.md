@@ -3330,3 +3330,15 @@
 - Pre-change backup: `SEO-BACKUPS/2026-12-11/pre-guide-title-meta-alignment/how-food-waste-dryer-works-index.html.before`
 - Validation: Source check after commit confirms all three description fields match the approved text.
 - Deployment: GitHub commit `0c2dcf4`; Cloudflare production deployment pending confirmation.
+
+
+## SEO-0248 — Remove forced IP-based language redirect from root URL
+
+- Date: 2026-12-12
+- File: `functions/_middleware.js`
+- Finding: Middleware redirected human GET requests to `/` to a locale path based on Cloudflare country, despite the approved site behavior requiring a real root landing page and no IP/browser-language forced redirect.
+- Change: Removed the country-to-locale redirect map and redirect branch. Requests now continue to the root landing page through `context.next()`; visitor blocking, analytics recording, bot classification and visitor recording remain intact.
+- Scope: Root-path routing only. No localized page content, hreflang, canonical, sitemap, article records, products or navigation changed.
+- Backup: Original middleware saved at `SEO-BACKUPS/2026-12-12/pre-remove-ip-language-redirect/functions/_middleware.js.before`; original changelog saved alongside it.
+- Validation: Source-level check confirms the middleware no longer contains the country redirect map or a root-path 302 branch. Runtime/production response verification is pending Cloudflare Pages deployment.
+- Deployment: Pending PR review/merge and Cloudflare Pages production deployment.
