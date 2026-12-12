@@ -7,7 +7,7 @@
 - Purpose: Make the product and published-resource sitemap endpoints discoverable to search engines through the standard robots.txt sitemap declarations.
 - Validation: Confirmed the corresponding Cloudflare Pages Functions source files exist and generate localized product/resource URL sets with hreflang alternates. Live endpoint response was not independently verified in this step; verify HTTP 200 and XML validity after deployment before submitting these sitemap URLs in Search Console/Bing.
 - Backup: Original robots.txt and changelog saved under `SEO-BACKUPS/2026-12-12/pre-dynamic-sitemap-robots/`.
-- Deployment: Prepared on branch `seo/declare-dynamic-sitemaps-robots-2026-12-12`; pending review/merge and Cloudflare Pages deployment.
+- Deployment: PR #59 squash-merged into main as commit `8e6f277e80e1cb407733ac9051d2b837906b160e`. Cloudflare Pages deployment, live sitemap endpoint HTTP/XML validation and Search Console/Bing submission remain pending.
 
 ---
 
