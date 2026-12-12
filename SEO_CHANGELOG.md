@@ -1,3 +1,16 @@
+## DATA-0249 — Remove unverified rated-power placeholder from buyer guide
+
+- Date: 2026-12-12
+- Page: `/en/resources/how-food-waste-dryer-works/`
+- Finding: The SHL-25A row in the model comparison table displayed the editorial placeholder `[Confirm rated power]`, which could be mistaken for published specification data.
+- Change: Replaced the placeholder with `Not specified`. The current approved product data does not list SHL-25A rated power; no value was inferred or added.
+- Scope: One table cell only. No other model values, article copy, title, metadata, schema, images, canonical, hreflang or navigation changed.
+- Backup: Original page saved at `SEO-BACKUPS/2026-12-12/pre-remove-unverified-placeholder/en/resources/how-food-waste-dryer-works/index.html`.
+- Validation: Confirmed the exact placeholder existed before editing and is absent from the revised page. Localized article versions were checked; the placeholder was found only in the English page.
+- Deployment: Commit created on main; Cloudflare Pages production deployment and post-deployment verification pending.
+
+---
+
 ## SEO-0247 — Declare dynamic product and resource sitemaps
 
 - Date: 2026-12-12
