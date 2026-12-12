@@ -98,4 +98,37 @@
     else footer.appendChild(social);
   }
 
+
+  var footer=document.querySelector("footer");
+  if(footer){
+    var footerContacts=footer.querySelector(".footer-contact-links");
+    if(!footerContacts){
+      footerContacts=document.createElement("div");
+      footerContacts.className="footer-contact-links";
+      footer.appendChild(footerContacts);
+    }
+    var contactLabels={
+      en:["Inquiry form","WhatsApp","Email: zhongyuwang786@gmail.com","Privacy","Terms","Cookie policy"],
+      ja:["お問い合わせフォーム","WhatsApp","メール: zhongyuwang786@gmail.com","プライバシー","利用規約","Cookieポリシー"],
+      ko:["문의 양식","WhatsApp","이메일: zhongyuwang786@gmail.com","개인정보 처리방침","이용약관","쿠키 정책"],
+      es:["Formulario de consulta","WhatsApp","Correo: zhongyuwang786@gmail.com","Privacidad","Términos","Política de cookies"],
+      pt:["Formulário de consulta","WhatsApp","E-mail: zhongyuwang786@gmail.com","Privacidade","Termos","Política de cookies"],
+      de:["Anfrageformular","WhatsApp","E-Mail: zhongyuwang786@gmail.com","Datenschutz","Nutzungsbedingungen","Cookie-Richtlinie"],
+      ru:["Форма запроса","WhatsApp","Эл. почта: zhongyuwang786@gmail.com","Конфиденциальность","Условия","Политика cookies"],
+      ar:["نموذج الاستفسار","WhatsApp","البريد الإلكتروني: zhongyuwang786@gmail.com","الخصوصية","الشروط","سياسة ملفات تعريف الارتباط"],
+      "zh-cn":["询盘表单","WhatsApp","联系邮箱：zhongyuwang786@gmail.com","隐私政策","使用条款","Cookie 政策"],
+      "zh-tw":["詢價表單","WhatsApp","聯絡信箱：zhongyuwang786@gmail.com","隱私權政策","使用條款","Cookie 政策"]
+    };
+    var labelsForFooter=contactLabels[locale]||contactLabels.en;
+    footerContacts.innerHTML='<a href="/'+locale+'/#contact">'+labelsForFooter[0]+'</a> · <a href="https://wa.me/8615820479535" target="_blank" rel="noopener noreferrer">'+labelsForFooter[1]+'</a> · <a href="mailto:zhongyuwang786@gmail.com">'+labelsForFooter[2]+'</a>';
+    var bottom=footer.querySelector(".footer-bottom");
+    if(!bottom){bottom=document.createElement("div");bottom.className="footer-bottom";footer.appendChild(bottom);}
+    bottom.innerHTML='<span>© 2026 Electric Food Waste Dryers</span><span><a href="/'+locale+'/privacy/">'+labelsForFooter[3]+'</a> · <a href="/'+locale+'/terms/">'+labelsForFooter[4]+'</a> · <a href="/'+locale+'/cookies/">'+labelsForFooter[5]+'</a></span>';
+    var walker=document.createTreeWalker(footer,NodeFilter.SHOW_TEXT);
+    var node;
+    while((node=walker.nextNode())){
+      node.nodeValue=node.nodeValue.replace(/义乌市飞浦星日用品有限公司/g,"").replace(/義烏市飛浦星日用品有限公司/g,"");
+    }
+  }
+
 })();
