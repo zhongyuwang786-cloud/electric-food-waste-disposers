@@ -22,3 +22,9 @@
 - lastmod is populated only for pages whose content was changed and verified in this update. Unchanged URLs are intentionally not assigned a fabricated modification date.
 - No live deployment or external crawler snapshot is claimed by this change log.
 - The official company legal name/address have not been added because they have not yet been confirmed.
+
+## Follow-up — 2026-12-12
+- Updated the English guide's Open Graph and Twitter image to the existing site banner asset: `/assets/images/banner-homepage.webp`.
+- Updated the Article structured-data image to the same asset and set `dateModified` to `2026-12-12` to reflect this content change.
+- The product sitemap currently contains 100 URLs and 1 verified `lastmod`; the content sitemap contains 27 URLs and 11 verified `lastmod` values. Remaining URLs are not assigned dates because their individual last-modified dates have not yet been verified. This avoids publishing fabricated dates.
+- The production article URL was checked and still returns the old title/description at the time of this follow-up. PR #61 remains open and unmerged; this branch update is not yet in the production site.
