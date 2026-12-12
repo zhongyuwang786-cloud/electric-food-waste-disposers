@@ -7,7 +7,7 @@
 - Purpose: Ensure the shared navigation script is revalidated on each visit so fixes to Products, OEM / ODM, Factory and Resources are not hidden by a stale browser copy.
 - Backup: Original `public/_headers` and changelog saved under `SEO-BACKUPS/2026-12-12/pre-navigation-cache-fix/`.
 - Validation: Source rule order verified; Cloudflare Pages deployment and live response header / browser test pending.
-- Deployment: Prepared on branch `fix/navigation-script-cache-2026-12-12`; pending review/merge.
+- Deployment: PR #56 squash-merged into main as commit `22539b79feca52be7a3ecff6cb520e40f49b4f6b`. Cloudflare Pages deployment and live response-header/browser testing remain pending.
 
 ---
 
