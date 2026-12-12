@@ -3433,3 +3433,11 @@
 - Finding: Live production fetch after the reported deployment still returned the stale D1/CMS article: nine model rows, no SHL-23C Black row, and SHL-25A rated power shown as an unverified placeholder. The isolated static asset in GitHub is correct and contains ten rows, including SHL-23C White and Black, with SHL-25A rated power marked `Not specified`. The generic `functions/[lang]/resources/[slug].js` handler continued to win in production despite its exact-slug bypass.
 - Change: Added the more-specific Pages Function `functions/en/resources/how-food-waste-dryer-works.js`. It bypasses D1 and serves only the isolated static asset at `/__static/how-food-waste-dryer-works/index.html?rev=tech-0254`; all other resource URLs and language routes remain unchanged.
 - Validation: GitHub source confirms the exact route exists and the static asset contains ten model rows, SHL-23C Black, and no unverified placeholder. Production must be redeployed and rechecked before this is marked complete. Do not submit IndexNow until the live canonical HTML passes all three checks.
+
+
+## TECH-0255 — Corrected legacy resource-route asset revision (2026-12-12)
+- Production re-test after TECH-0254 still returned the old nine-model article, including the unverified tenth-model disclaimer.
+- The exact route file and corrected static asset exist on the default branch, but the live response is still being served through the generic `[lang]/resources/[slug]` handler.
+- Updated that generic handler's exact-slug asset revision from `tech-0253` to `tech-0254`, so both route paths request the same corrected static HTML.
+- Scope is limited to `/en/resources/how-food-waste-dryer-works/`; no database records, other language routes, or unrelated pages changed.
+- Production verification remains pending until the new Pages deployment is live.
