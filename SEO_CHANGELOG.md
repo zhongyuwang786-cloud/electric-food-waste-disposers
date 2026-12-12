@@ -1,3 +1,16 @@
+## SEO-0241 — Optimize 13 page titles and meta descriptions
+
+- Date: 2026-12-12
+- Scope: English homepage, OEM/ODM page, SHL-23C and SHL-23D product pages, OEM/ODM buyer guide, SHL-24B Spanish and Portuguese product pages, Japanese product overview and SHL-24B page, Simplified and Traditional Chinese product overviews, SHL-25F product title, and English dryer-vs-grinder article title.
+- Audit basis: OpenSEO domain crawl completed 50 pages. It found 7 descriptions over 160 characters, 4 descriptions under 70 characters, and 2 titles over 60 characters. All findings were informational severity.
+- Changes: Shortened long English and localized product descriptions while retaining confirmed model details; expanded Japanese and Chinese descriptions with buyer intent and OEM/ODM context; shortened two English titles while preserving primary search terms.
+- No changes to product specifications, page body copy, canonical URLs, hreflang, schema, images, or navigation.
+- Backups: Original page HTML files saved under `SEO-BACKUPS/2026-12-12/pre-metadata-cleanup/`; original changelog saved in the same folder.
+- Deployment: Prepared on branch `seo/metadata-cleanup-2026-12-12`; pending review/merge and Cloudflare Pages deployment.
+- Validation: Source-level changes only; rerun crawl after deployment to confirm title/description warnings are resolved. Search engines may rewrite snippets and do not guarantee display of supplied descriptions.
+
+---
+
 ## SEO-0240 — Restore indexability for all nine non-English language directories
 
 - Date: 2026-12-12
