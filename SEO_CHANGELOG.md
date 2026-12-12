@@ -7,7 +7,7 @@
 - Facts used: Dryers combine heating, drying and grinding in a removable pot; sink grinders mechanically grind and discharge through plumbing; OEM/ODM MOQ 500+; logo, packaging and manual customization; voltage/plug/appearance/color options subject to selected-product confirmation; sample orders and factory inspections supported; lead time confirmed per order.
 - Backups: Original HTML files and changelog saved under `SEO-BACKUPS/2026-12-12/pre-visible-faqs/`.
 - Validation: JSON-LD parses; Q&A text in structured data matches the visible FAQ sections. Pending merge, deployment and live rich-results validation.
-- Deployment: Prepared on branch `geo/add-visible-faqs-to-buyer-guides-2026-12-12`; pending review/merge.
+- Deployment: PR #55 squash-merged into main as commit `81617a54e7592acfb5d4fcbaa02a5d751c336594`. Cloudflare Pages deployment and live rich-results validation remain pending.
 
 ---
 
