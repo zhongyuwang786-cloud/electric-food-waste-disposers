@@ -1,3 +1,16 @@
+## GEO-0243 — Add visible FAQs to buyer guides and align FAQPage schema
+
+- Date: 2026-12-12
+- Pages: `/en/resources/food-waste-dryer-vs-grinder/` and `/en/resources/oem-odm-food-waste-dryer-buyers-guide/`.
+- Finding: Both pages contained FAQPage JSON-LD without a corresponding visible FAQ section. The comparison-page schema also omitted the dryer's grinding function and overstated uncertainty about sink connection.
+- Change: Added concise visible FAQ sections to both articles and updated each FAQPage JSON-LD to match the visible question-and-answer text.
+- Facts used: Dryers combine heating, drying and grinding in a removable pot; sink grinders mechanically grind and discharge through plumbing; OEM/ODM MOQ 500+; logo, packaging and manual customization; voltage/plug/appearance/color options subject to selected-product confirmation; sample orders and factory inspections supported; lead time confirmed per order.
+- Backups: Original HTML files and changelog saved under `SEO-BACKUPS/2026-12-12/pre-visible-faqs/`.
+- Validation: JSON-LD parses; Q&A text in structured data matches the visible FAQ sections. Pending merge, deployment and live rich-results validation.
+- Deployment: Prepared on branch `geo/add-visible-faqs-to-buyer-guides-2026-12-12`; pending review/merge.
+
+---
+
 ## GEO-0242 — Align FAQ structured data with visible article content
 
 - Date: 2026-12-12
