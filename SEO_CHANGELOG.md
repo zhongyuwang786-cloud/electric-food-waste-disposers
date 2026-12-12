@@ -6,7 +6,7 @@
 - Changes: Shortened long English and localized product descriptions while retaining confirmed model details; expanded Japanese and Chinese descriptions with buyer intent and OEM/ODM context; shortened two English titles while preserving primary search terms.
 - No changes to product specifications, page body copy, canonical URLs, hreflang, schema, images, or navigation.
 - Backups: Original page HTML files saved under `SEO-BACKUPS/2026-12-12/pre-metadata-cleanup/`; original changelog saved in the same folder.
-- Deployment: Prepared on branch `seo/metadata-cleanup-2026-12-12`; pending review/merge and Cloudflare Pages deployment.
+- Deployment: PR #53 squash-merged into main as commit `2a50d1b3d70c209d7a9cd1b8ed7aa0dd03adfe96`. Cloudflare Pages production deployment and live recrawl remain pending.
 - Validation: Source-level changes only; rerun crawl after deployment to confirm title/description warnings are resolved. Search engines may rewrite snippets and do not guarantee display of supplied descriptions.
 
 ---
