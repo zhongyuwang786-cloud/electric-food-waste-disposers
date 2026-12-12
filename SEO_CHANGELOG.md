@@ -3018,7 +3018,7 @@
 - Reason: Make already-published English CMS articles discoverable from the English Knowledge Center without changing article content, slugs, metadata, or publication records.
 - File: `functions/api/resources.js`
 - Validation: Source-level check confirms the English mapping now supplies `content`; production API response must be checked after Cloudflare Pages deployment.
-- Deployment: Pending PR review/merge and Cloudflare Pages production deployment.
+- Deployment: User confirmed Cloudflare Pages deployment succeeded on 2026-12-12. Production HTTP status/Location verification remains unconfirmed because the available web and runtime fetchers could not resolve the production host.
 
 
 ## 2026-11-18 — CMS resource listing fix merged
