@@ -1,3 +1,14 @@
+## SEO-0254 — Add importer model guide to resource sitemap and expose child sitemaps
+
+- Date: 2026-12-12
+- Finding: The live-branch source for `functions/sitemap-resources.xml.js` listed only four English resource URLs and omitted the newly published `/en/resources/food-waste-dryer-models-for-importers/` guide. The current `public/robots.txt` declared only the sitemap index, not the product and resource child sitemap endpoints.
+- Change: Added the importer model-selection guide to the resource sitemap with its December 12 last-modified date. Added explicit Sitemap declarations for `/sitemap-products.xml` and `/sitemap-resources.xml` while preserving the existing sitemap index and unrestricted crawl rule.
+- Scope: Resource sitemap URL list and robots.txt declarations only. No article body, product specifications, canonical tags, redirects or language routing changed.
+- Backups: `SEO-BACKUPS/2026-12-12/pre-resource-sitemap-repair/`.
+- Validation: Source-level XML generation and robots.txt content reviewed. Production HTTP 200/XML validation and Search Console sitemap submission must be confirmed after Cloudflare Pages deployment.
+
+---
+
 ## TECH-0250 — Restore curated static guide at production route
 
 - Date: 2026-12-12
