@@ -1,3 +1,19 @@
+## SEO-0240 — Restore indexability for all nine non-English language directories
+
+- Date: 2026-12-12
+- Pages/languages: ja, ko, es, pt, de, ru, ar, zh-cn and zh-tw; all public pages under these locale paths.
+- Change type: Technical SEO / HTTP indexing directives.
+- Before: `public/_headers` applied `X-Robots-Tag: noindex, follow` to every URL under all nine non-English locale directories, despite page-level meta robots declaring `index,follow`. The Dec 12 OpenSEO crawl detected 32 affected URLs in its 50-page sample as non-indexable.
+- After: Remove the nine blanket locale-wide noindex response-header rules. Keep the global security and cache headers unchanged. Individual pages retain their own robots meta directives.
+- Target search intent: Multilingual organic discovery for localized product, manufacturer, OEM/ODM and buyer-guide pages.
+- Reason: The blanket response header overrides page-level index directives and conflicts with the site's ten-language independent-URL and hreflang strategy. GSC already records impressions for localized pages, so preserve their ability to be indexed.
+- Files: `public/_headers`; exact original backed up at `SEO-BACKUPS/2026-12-12/pre-restore-multilingual-indexing/_headers`.
+- Validation: Source diff confirms only the nine locale-wide noindex blocks were removed; security/cache headers were retained. Pending Cloudflare Pages deployment and live HTTP response verification.
+- Deployment: PR branch only; not merged or deployed.
+- Note: This removes a blanket block, not an instruction to index every URL. Google/Bing still decide indexing based on page quality, canonicals, links and crawl signals.
+
+---
+
 ## SITE-2026-11-28 — 在全站 Footer 增加 YouTube 频道入口
 
 - 日期：2026-11-28
