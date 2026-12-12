@@ -1,3 +1,16 @@
+## TECH-0244 — Prevent stale navigation script caching
+
+- Date: 2026-12-12
+- Scope: `/site-ui.js`, used to normalize the four primary navigation links and create the mobile navigation across localized pages.
+- Finding: `public/_headers` applied a seven-day browser cache policy to all root-level JavaScript files. The shared, non-fingerprinted `site-ui.js` can therefore remain stale in visitors' browsers after a navigation fix is deployed, potentially leaving old menu behavior in place.
+- Change: Add a more specific `/site-ui.js` cache rule before the generic JavaScript rule: `Cache-Control: public, max-age=0, must-revalidate`. Keep the seven-day cache for other JavaScript files and preserve all security and other cache headers.
+- Purpose: Ensure the shared navigation script is revalidated on each visit so fixes to Products, OEM / ODM, Factory and Resources are not hidden by a stale browser copy.
+- Backup: Original `public/_headers` and changelog saved under `SEO-BACKUPS/2026-12-12/pre-navigation-cache-fix/`.
+- Validation: Source rule order verified; Cloudflare Pages deployment and live response header / browser test pending.
+- Deployment: Prepared on branch `fix/navigation-script-cache-2026-12-12`; pending review/merge.
+
+---
+
 ## GEO-0243 — Add visible FAQs to buyer guides and align FAQPage schema
 
 - Date: 2026-12-12
