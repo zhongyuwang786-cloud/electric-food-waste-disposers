@@ -5,6 +5,7 @@
   ],
   "exclude": [
     "/en/resources/how-food-waste-dryer-works",
-    "/en/resources/how-food-waste-dryer-works/"
+    "/en/resources/how-food-waste-dryer-works/",
+    "/en/resources/how-food-waste-dryer-works*"
   ]
 }
