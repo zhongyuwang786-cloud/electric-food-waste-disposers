@@ -1,3 +1,15 @@
+## SEO-0255 — Add a static internal link to the importer model-selection guide
+
+- Date: 2026-12-12
+- Page: `/en/resources/`
+- Finding: The new `/en/resources/food-waste-dryer-models-for-importers/` guide was included in the resource sitemap, but the static English Knowledge Center HTML did not link to it. Its other resource cards are hard-coded for non-JavaScript discovery; relying only on the client-side CMS card injection would leave Google discovery dependent on JavaScript rendering and the D1 publication state.
+- Change: Added one static buyer-guide card linking directly to the canonical importer model-selection URL. The existing resource cards, dynamic CMS injection, article content, metadata, schema, language versions and product specifications were not changed.
+- Backup: `SEO-BACKUPS/2026-12-12/pre-importer-guide-internal-link/`.
+- Validation: Source check confirms the canonical importer guide URL appears as a static anchor in the English resource hub. Production rendering and Google discovery remain pending after Cloudflare deployment and subsequent Search Console refresh.
+- Deployment: Awaiting Cloudflare Pages production deployment.
+
+---
+
 ## SEO-0254 — Add importer model guide to resource sitemap and expose child sitemaps
 
 - Date: 2026-12-12
