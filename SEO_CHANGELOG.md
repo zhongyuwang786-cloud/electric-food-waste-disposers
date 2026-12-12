@@ -3374,3 +3374,13 @@
 - Submitted 18 changed English product/resource URLs and legacy redirects to IndexNow. The existing project key is `8f7d199f27cf4c48ab7ba01d15d732c0`; its root verification file was missing from the repository, so add it before search engines can verify the submission.
 - Google Search Console inspection reports all ten new English model URLs as submitted and indexed, with matching user and Google canonicals. The stored last crawl times are Dec 10, 2026, so post-deployment recrawl is not yet confirmed.
 - Product rich-result eligibility remains unavailable without offers, reviews or aggregate ratings. These were intentionally not added because the product pages do not publish prices or review data.
+
+
+## TECH-0251 — Explicitly serve static asset for the how-it-works article
+
+- Date: 2026-12-12
+- File: `functions/[lang]/resources/[slug].js`
+- Finding: After production deployment of `9078c641804582d21b0dafc3f6756fd3abd1dc01`, the public article still returned the old D1-rendered content, despite the exact-slug `context.next()` bypass. The static source already contains the corrected ten-model table and marks SHL-25A rated power as `Not specified`.
+- Change: For the exact slug `how-food-waste-dryer-works`, explicitly return `context.env.ASSETS.fetch(context.request)` so Pages serves the matching static asset rather than continuing through the previous dynamic route. All other resource slugs retain their existing CMS behavior.
+- Backup: Previous route function saved at `SEO-BACKUPS/2026-12-12/pre-explicit-static-asset-fallback/functions/lang/resources/slug.js`; previous changelog saved at `SEO-BACKUPS/2026-12-12/pre-tech-0251-explicit-static-fallback/SEO_CHANGELOG.md.before`.
+- Validation: GitHub source updated and backup committed. Production deployment and live HTML verification are pending. Do not mark complete or resubmit IndexNow until the public page displays all ten verified rows and `Not specified` for SHL-25A.
