@@ -82,31 +82,7 @@
   }
 
   var footer=document.querySelector("footer");
-  if(footer&&!footer.querySelector(".footer-social-links")){
-    var social=document.createElement("div");
-    social.className="footer-social-links";
-    var youtube=document.createElement("a");
-    youtube.className="footer-youtube-link";
-    youtube.href="https://www.youtube.com/@ElectricFoodWasteDisposers";
-    youtube.target="_blank";
-    youtube.rel="noopener noreferrer";
-    youtube.setAttribute("aria-label","YouTube — Electric Food Waste Dryers");
-    youtube.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4L15.8 12l-6.2 3.6Z"/></svg><span>YouTube</span>';
-    social.appendChild(youtube);
-    var footerBottom=footer.querySelector(".footer-bottom");
-    if(footerBottom)footer.insertBefore(social,footerBottom);
-    else footer.appendChild(social);
-  }
-
-
-  var footer=document.querySelector("footer");
   if(footer){
-    var footerContacts=footer.querySelector(".footer-contact-links");
-    if(!footerContacts){
-      footerContacts=document.createElement("div");
-      footerContacts.className="footer-contact-links";
-      footer.appendChild(footerContacts);
-    }
     var contactLabels={
       en:["Inquiry form","WhatsApp","Email: zhongyuwang786@gmail.com","Privacy","Terms","Cookie policy"],
       ja:["お問い合わせフォーム","WhatsApp","メール: zhongyuwang786@gmail.com","プライバシー","利用規約","Cookieポリシー"],
@@ -120,15 +96,6 @@
       "zh-tw":["詢價表單","WhatsApp","聯絡信箱：zhongyuwang786@gmail.com","隱私權政策","使用條款","Cookie 政策"]
     };
     var labelsForFooter=contactLabels[locale]||contactLabels.en;
-    footerContacts.innerHTML='<a href="/'+locale+'/#contact">'+labelsForFooter[0]+'</a> · <a href="https://wa.me/8615820479535" target="_blank" rel="noopener noreferrer">'+labelsForFooter[1]+'</a> · <a href="mailto:zhongyuwang786@gmail.com">'+labelsForFooter[2]+'</a>';
-    var bottom=footer.querySelector(".footer-bottom");
-    if(!bottom){bottom=document.createElement("div");bottom.className="footer-bottom";footer.appendChild(bottom);}
-    bottom.innerHTML='<span>© 2026 Electric Food Waste Dryers</span><span><a href="/'+locale+'/privacy/">'+labelsForFooter[3]+'</a> · <a href="/'+locale+'/terms/">'+labelsForFooter[4]+'</a> · <a href="/'+locale+'/cookies/">'+labelsForFooter[5]+'</a></span>';
-    var walker=document.createTreeWalker(footer,NodeFilter.SHOW_TEXT);
-    var node;
-    while((node=walker.nextNode())){
-      node.nodeValue=node.nodeValue.replace(/义乌市飞浦星日用品有限公司/g,"").replace(/義烏市飛浦星日用品有限公司/g,"");
-    }
+    footer.innerHTML='<div class="footer-contact-links"><a href="/'+locale+'/#contact">'+labelsForFooter[0]+'</a> · <a href="https://wa.me/8615820479535" target="_blank" rel="noopener noreferrer">'+labelsForFooter[1]+'</a> · <a href="mailto:zhongyuwang786@gmail.com">'+labelsForFooter[2]+'</a></div><div class="footer-bottom"><span>© 2026 Electric Food Waste Dryers</span><span><a href="/'+locale+'/privacy/">'+labelsForFooter[3]+'</a> · <a href="/'+locale+'/terms/">'+labelsForFooter[4]+'</a> · <a href="/'+locale+'/cookies/">'+labelsForFooter[5]+'</a></span></div>';
   }
-
 })();
