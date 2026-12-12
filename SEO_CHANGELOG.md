@@ -3342,3 +3342,10 @@
 - Backup: Original middleware saved at `SEO-BACKUPS/2026-12-12/pre-remove-ip-language-redirect/functions/_middleware.js.before`; original changelog saved alongside it.
 - Validation: Source-level check confirms the middleware no longer contains the country redirect map or a root-path 302 branch. Runtime/production response verification is pending Cloudflare Pages deployment.
 - Deployment: Pending PR review/merge and Cloudflare Pages production deployment.
+
+## 2026-12-12 — Product template finalization and IndexNow
+
+- Differentiated the Product overview copy from the first-screen introduction for SHL-23C white, SHL-23C black and SHL-23D across all ten locales. Commits: 527bf00, d93b281, 1cee47b, 7c392f0.
+- Submitted 18 changed English product/resource URLs and legacy redirects to IndexNow. The existing project key is `8f7d199f27cf4c48ab7ba01d15d732c0`; its root verification file was missing from the repository, so add it before search engines can verify the submission.
+- Google Search Console inspection reports all ten new English model URLs as submitted and indexed, with matching user and Google canonicals. The stored last crawl times are Dec 10, 2026, so post-deployment recrawl is not yet confirmed.
+- Product rich-result eligibility remains unavailable without offers, reviews or aggregate ratings. These were intentionally not added because the product pages do not publish prices or review data.
