@@ -1,0 +1,44 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+/assets/*
+  Cache-Control: public, max-age=604800
+
+/*.css
+  Cache-Control: public, max-age=604800
+
+/*.js
+  Cache-Control: public, max-age=604800
+
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ja/*
+  X-Robots-Tag: noindex, follow
+
+/ko/*
+  X-Robots-Tag: noindex, follow
+
+/es/*
+  X-Robots-Tag: noindex, follow
+
+/pt/*
+  X-Robots-Tag: noindex, follow
+
+/de/*
+  X-Robots-Tag: noindex, follow
+
+/ru/*
+  X-Robots-Tag: noindex, follow
+
+/ar/*
+  X-Robots-Tag: noindex, follow
+
+/zh-cn/*
+  X-Robots-Tag: noindex, follow
+
+/zh-tw/*
+  X-Robots-Tag: noindex, follow
