@@ -1,3 +1,16 @@
+## SEO-0245 — Fix localized product meta description lengths
+
+- Date: 2026-12-12
+- Scope: SHL-23A and SHL-23C product pages in Spanish, Portuguese and Japanese; SHL-23A and SHL-24B product pages in Simplified and Traditional Chinese.
+- Audit basis: Post-deployment 50-page OpenSEO crawl reported four descriptions over 160 characters and six descriptions under 70 characters.
+- Change: Rewrote only the affected meta descriptions in the corresponding page languages. Retained the confirmed model capacities and rated power: SHL-23A / SHL-23C 3.8 L / 4.8 L, 500 W; SHL-24B 4 L / 4.8 L, 550 W. Added concise OEM/ODM and buyer relevance without adding unsupported product claims.
+- Validation: Source checks show all ten descriptions are between 78 and 139 characters. No title, body content, product image, specifications, canonical, hreflang, schema or navigation changes.
+- Backups: Original ten page HTML files and original changelog saved under `SEO-BACKUPS/2026-12-12/pre-localized-product-meta/`.
+- Deployment: Prepared on branch `seo/localized-product-meta-cleanup-2026-12-12`; pending review/merge and Cloudflare Pages deployment.
+- Follow-up: Re-run crawl after deployment. Search engines may rewrite snippets and do not guarantee the exact supplied description will appear.
+
+---
+
 ## TECH-0244 — Prevent stale navigation script caching
 
 - Date: 2026-12-12
