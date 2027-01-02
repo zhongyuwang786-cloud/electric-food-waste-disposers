@@ -3457,3 +3457,5 @@
 - Audited the ten localized homepage Organization JSON-LD blocks. Found an incorrect `alternateName` on `public/zh-tw/index.html` identifying the business as `义乌市飞浦星日用品有限公司` (Yiwu). This conflicts with the owner's confirmed business identity and was removed; the existing Electric Food Waste Dryers Organization `@id`, name, and canonical URL were preserved.
 - Backup: `SEO-BACKUPS/2027-01-02/pre-entity-disambiguation/public/zh-tw/index.html`.
 - Source change committed; production deployment and live verification are still pending. No claim is made that Gemini has been corrected yet.
+
+- Follow-up source check found the same incorrect Yiwu legal name in the Traditional Chinese homepage footer copyright line; replaced it with the site's confirmed brand name, `Electric Food Waste Dryers`. Re-read confirms no remaining occurrence of the Yiwu name in `public/zh-tw/index.html`.
