@@ -3459,3 +3459,5 @@
 - Source change committed; production deployment and live verification are still pending. No claim is made that Gemini has been corrected yet.
 
 - Follow-up source check found the same incorrect Yiwu legal name in the Traditional Chinese homepage footer copyright line; replaced it with the site's confirmed brand name, `Electric Food Waste Dryers`. Re-read confirms no remaining occurrence of the Yiwu name in `public/zh-tw/index.html`.
+
+- Completed the same footer correction on the remaining four locale homepages (de, ru, ar, zh-cn). Together with ja, ko, es, pt and zh-tw, all ten localized homepages now remove the incorrect Yiwu company name from the footer; the root and English homepages had no such attribution. All affected source files have pre-change backups under `SEO-BACKUPS/2027-01-02/pre-entity-disambiguation/`. Production deployment and live verification remain pending.
