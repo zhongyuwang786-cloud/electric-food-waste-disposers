@@ -3451,3 +3451,9 @@
 - Updated that generic handler's exact-slug asset revision from `tech-0253` to `tech-0254`, so both route paths request the same corrected static HTML.
 - Scope is limited to `/en/resources/how-food-waste-dryer-works/`; no database records, other language routes, or unrelated pages changed.
 - Production verification remains pending until the new Pages deployment is live.
+
+## SEO-0260 — Entity disambiguation (2027-01-02)
+- Confirmed by the site owner that electricfoodwaste.com and foodcycler-manufacturer.top are independent and unrelated businesses; no affiliation or authorization exists.
+- Audited the ten localized homepage Organization JSON-LD blocks. Found an incorrect `alternateName` on `public/zh-tw/index.html` identifying the business as `义乌市飞浦星日用品有限公司` (Yiwu). This conflicts with the owner's confirmed business identity and was removed; the existing Electric Food Waste Dryers Organization `@id`, name, and canonical URL were preserved.
+- Backup: `SEO-BACKUPS/2027-01-02/pre-entity-disambiguation/public/zh-tw/index.html`.
+- Source change committed; production deployment and live verification are still pending. No claim is made that Gemini has been corrected yet.
